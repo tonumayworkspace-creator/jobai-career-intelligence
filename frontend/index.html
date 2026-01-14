@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>JobAI — AI Career Engine</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JobAI - AI-powered career intelligence engine">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Space Grotesk', sans-serif;
+      background: radial-gradient(circle at top, #2563eb, #020617);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    canvas {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+    }
+
+    .orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(120px);
+      opacity: 0.35;
+      animation: float 16s infinite alternate ease-in-out;
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    .orb.blue { background: #3b82f6; width: 320px; height: 320px; top: 10%; left: 10%; }
+    .orb.purple { background: #8b5cf6; width: 280px; height: 280px; bottom: 10%; right: 10%; }
+
+    @keyframes float { to { transform: translateY(-60px); } }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 80px 20px;
+      animation: fadeIn 0.8s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .header h1 {
+      font-size: 54px;
+      background: linear-gradient(90deg, #93c5fd, #e0e7ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .header p {
+      opacity: .85;
+      max-width: 640px;
+      margin: auto;
+      font-size: 17px;
+    }
+
+    .glass {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      backdrop-filter: blur(28px);
+      border-radius: 34px;
+      padding: 45px;
+      box-shadow: 0 50px 150px rgba(0,0,0,.65);
+      transform-style: preserve-3d;
+      transition: transform 0.2s ease;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 26px;
+    }
+
+    .field {
+      position: relative;
+    }
+
+    .field select,
+    .field input {
+      width: 100%;
+      padding: 18px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 20px;
+      color: white;
+      font-size: 15px;
+      outline: none;
+    }
+
+    .field select:focus,
+    .field input:focus {
+      border-color: #60a5fa;
+      box-shadow: 0 0 0 3px rgba(96,165,250,.25);
+    }
+
+    .field label {
+      position: absolute;
+      top: -10px;
+      left: 16px;
+      background: #020617;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      color: #93c5fd;
+    }
+
+    .actions {
+      display: flex;
+      gap: 22px;
+      margin-top: 40px;
+    }
+
+    button {
+      flex: 1;
+      padding: 18px;
+      border-radius: 999px;
+      border: none;
+      font-weight: 600;
+      font-size: 15px;
+      cursor: pointer;
+      background: linear-gradient(135deg,#4f46e5,#2563eb);
+      color: white;
+      box-shadow: 0 25px 80px rgba(37,99,235,.6);
+      transition: .3s ease;
+    }
+
+    button:focus-visible {
+      outline: 3px solid #93c5fd;
+      outline-offset: 4px;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 35px 90px rgba(37,99,235,.75);
+    }
+
+    .results {
+      margin-top: 60px;
+      display: grid;
+      gap: 24px;
+    }
+
+    .result-card {
+      padding: 28px;
+      border-radius: 30px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      backdrop-filter: blur(20px);
+    }
+
+    .company-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(160px,1fr));
+      gap: 18px;
+      margin-top: 15px;
+    }
+
+    .company {
+      background: rgba(255,255,255,0.08);
+      padding: 18px;
+      border-radius: 20px;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,.1);
+    }
+
+    @media(max-width:768px){
+      .grid{grid-template-columns:1fr;}
+      .header h1{font-size:42px;}
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .orb, .container, button, .glass { animation: none; transition: none; }
+      canvas { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<canvas id="particles" aria-hidden="true"></canvas>
+<div class="orb blue"></div>
+<div class="orb purple"></div>
+
+<main class="container" role="main">
+  <header class="header">
+    <h1>JobAI</h1>
+    <p>AI-powered career intelligence engine that predicts your best-fit companies.</p>
+  </header>
+
+  <section class="glass" id="glass" aria-label="Prediction form">
+    <div class="grid">
+      <div class="field"><select id="city"><option>bangalore</option><option>hyderabad</option><option>pune</option></select><label for="city">City</label></div>
+      <div class="field"><select id="industry"><option>it</option><option>product</option><option>fintech</option></select><label for="industry">Industry</label></div>
+      <div class="field"><select id="role"><option>data scientist</option><option>data analyst</option><option>ml engineer</option></select><label for="role">Role</label></div>
+      <div class="field"><input id="package_lpa" value="12"><label for="package_lpa">Expected Package</label></div>
+      <div class="field"><select id="wfh"><option>yes</option><option>no</option><option>hybrid</option></select><label for="wfh">WFH</label></div>
+      <div class="field"><select id="applied"><option>no</option><option>yes</option></select><label for="applied">Applied</label></div>
+      <div class="field"><select id="application_status"><option>not_applied</option><option>pending</option><option>rejected</option></select><label for="application_status">Status</label></div>
+      <div class="field"><select id="gap_allowed"><option>yes</option><option>no</option></select><label for="gap_allowed">Gap Allowed</label></div>
+      <div class="field"><select id="source"><option>linkedin</option><option>naukri</option><option>referral</option></select><label for="source">Source</label></div>
+    </div>
+
+    <div class="actions">
+      <button onclick="send('predict')" aria-label="Predict best company">Predict</button>
+      <button onclick="send('recommend')" aria-label="Get company recommendations">Recommend</button>
+    </div>
+  </section>
+
+  <section id="results" class="results" aria-live="polite"></section>
+</main>
+
+<script>
+// ---------------- Performance optimized particles ----------------
+const canvas = document.getElementById("particles");
+const ctx = canvas.getContext("2d");
+let width, height, particles;
+
+function resize() {
+  width = canvas.width = window.innerWidth;
+  height = canvas.height = window.innerHeight;
+  initParticles();
+}
+
+function initParticles() {
+  const count = Math.min(60, Math.floor((width * height) / 30000));
+  particles = Array.from({length: count}, () => ({
+    x: Math.random()*width,
+    y: Math.random()*height,
+    r: Math.random()*1.5+0.5,
+    dx: Math.random()*0.3,
+    dy: Math.random()*0.3
+  }));
+}
+
+function animate() {
+  ctx.clearRect(0,0,width,height);
+  ctx.fillStyle="rgba(255,255,255,.35)";
+  for(const p of particles){
+    ctx.beginPath();
+    ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+    ctx.fill();
+    p.x+=p.dx; p.y+=p.dy;
+    if(p.x>width) p.x=0;
+    if(p.y>height) p.y=0;
+  }
+  requestAnimationFrame(animate);
+}
+
+resize();
+animate();
+window.addEventListener("resize", resize);
+
+// ---------------- API ----------------
+async function send(type){
+  const data = {
+    city: city.value,
+    industry: industry.value,
+    role: role.value,
+    package_lpa: parseFloat(package_lpa.value),
+    wfh: wfh.value,
+    applied: applied.value,
+    application_status: application_status.value,
+    gap_allowed: gap_allowed.value,
+    source: source.value
+  };
+
+  const endpoint = type==="predict"?"/predict":"/recommend";
+  const res = await fetch(endpoint,{
+    method:"POST",
+    headers:{"Content-Type":"application/json"},
+    body:JSON.stringify(data)
+  });
+
+  const json = await res.json();
+
+  if(json.error){
+    results.innerHTML = `<div class="result-card">Error: ${json.error}</div>`;
+    return;
+  }
+
+  if(type==="predict"){
+    results.innerHTML = `<div class="result-card"><h3>Predicted Company</h3><div class="company-grid"><div class="company">${json.predicted_company}</div></div></div>`;
+  } else {
+    results.innerHTML = `<div class="result-card"><h3>Top Recommendations</h3><div class="company-grid">${json.recommended_companies.map(c=>`<div class="company">${c}</div>`).join("")}</div></div>`;
+  }
+}
+</script>
+
+</body>
+</html>

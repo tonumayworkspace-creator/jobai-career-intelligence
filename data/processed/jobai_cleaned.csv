@@ -1,0 +1,1201 @@
+company,city,industry,role,package_lpa,wfh,applied,application_status,gap_allowed,source
+intel,hyderabad,research,data analyst,13.1,no,yes,selected,yes,linkedin
+qualcomm,gurgaon,consulting,data analyst,28.7,no,yes,selected,yes,company_career_page
+microsoft,gurgaon,it,software engineer,22.8,hybrid,yes,pending,conditional,indeed
+deloitte,chennai,consulting,business analyst,19.2,no,yes,selected,conditional,naukri
+oracle,mumbai,product,data scientist,7.2,no,yes,selected,no,linkedin
+sap,delhi,pharma,software engineer,7.2,yes,no,not_applied,conditional,linkedin
+meesho,kolkata,consulting,data analyst,4.6,no,no,not_applied,conditional,company_career_page
+samsung,hyderabad,research,data analyst,26.4,yes,no,not_applied,yes,company_career_page
+phonepe,hyderabad,pharma,business analyst,19.2,no,no,not_applied,yes,referral
+sap,chennai,pharma,intern,22.1,hybrid,yes,pending,conditional,company_career_page
+mindtree,chennai,fintech,data scientist,3.6,no,no,not_applied,conditional,indeed
+microsoft,delhi,product,data analyst,29.2,yes,no,not_applied,no,referral
+wipro,chennai,research,software engineer,25.5,no,yes,pending,no,naukri
+cred,noida,pharma,data scientist,8.7,yes,yes,pending,conditional,indeed
+biocon,kolkata,fintech,software engineer,7.9,no,yes,selected,conditional,naukri
+wipro,bangalore,product,data analyst,8.0,hybrid,yes,pending,no,indeed
+wipro,kolkata,consulting,business analyst,11.2,no,no,not_applied,conditional,linkedin
+qualcomm,hyderabad,consulting,intern,17.2,no,no,not_applied,yes,referral
+deloitte,pune,it,business analyst,14.7,hybrid,no,not_applied,conditional,company_career_page
+tech mahindra,hyderabad,pharma,intern,10.9,hybrid,yes,selected,no,company_career_page
+mindtree,gurgaon,consulting,data analyst,19.5,no,no,not_applied,yes,linkedin
+meesho,delhi,product,ml engineer,6.8,yes,yes,pending,yes,linkedin
+flipkart,noida,consulting,data analyst,10.9,yes,yes,pending,no,indeed
+google,mumbai,consulting,software engineer,12.9,no,yes,pending,conditional,company_career_page
+samsung,mumbai,research,business analyst,15.3,hybrid,no,not_applied,no,indeed
+cognizant,hyderabad,product,data scientist,24.2,yes,no,not_applied,yes,indeed
+mindtree,chennai,product,software engineer,8.4,yes,yes,pending,conditional,linkedin
+microsoft,hyderabad,pharma,data analyst,16.9,yes,yes,rejected,conditional,naukri
+amazon,gurgaon,research,data scientist,19.0,hybrid,no,not_applied,yes,naukri
+freshworks,kolkata,it,data scientist,4.3,yes,no,not_applied,no,naukri
+deloitte,noida,it,intern,19.4,hybrid,yes,selected,no,referral
+freshworks,hyderabad,product,data scientist,7.6,yes,no,not_applied,yes,naukri
+google,mumbai,product,business analyst,4.8,yes,no,not_applied,conditional,linkedin
+infosys,gurgaon,it,data analyst,28.6,yes,yes,rejected,no,naukri
+amazon,kolkata,product,data analyst,29.1,no,yes,rejected,no,naukri
+cipla,kolkata,research,intern,24.8,hybrid,no,not_applied,yes,company_career_page
+cipla,chennai,consulting,data analyst,11.2,hybrid,yes,pending,no,linkedin
+infosys,noida,consulting,software engineer,5.6,yes,yes,pending,yes,company_career_page
+wipro,hyderabad,product,intern,21.5,no,yes,pending,yes,indeed
+siemens,bangalore,it,software engineer,14.9,no,no,not_applied,no,company_career_page
+qualcomm,delhi,pharma,data scientist,6.3,no,yes,pending,conditional,referral
+cognizant,delhi,it,data analyst,16.4,no,yes,selected,conditional,company_career_page
+tech mahindra,mumbai,pharma,data scientist,3.9,yes,yes,rejected,no,company_career_page
+cognizant,gurgaon,pharma,intern,27.6,hybrid,yes,pending,conditional,referral
+meesho,hyderabad,pharma,data scientist,10.0,yes,yes,pending,conditional,company_career_page
+biocon,mumbai,product,software engineer,20.9,hybrid,no,not_applied,yes,referral
+tech mahindra,noida,it,ml engineer,11.4,yes,no,not_applied,no,linkedin
+tcs,delhi,research,data scientist,17.0,no,yes,pending,no,indeed
+samsung,kolkata,it,software engineer,17.8,yes,yes,pending,yes,indeed
+infosys,delhi,consulting,software engineer,8.0,yes,no,not_applied,yes,linkedin
+cipla,delhi,pharma,data analyst,29.2,yes,yes,pending,yes,referral
+zoho,gurgaon,consulting,business analyst,23.9,hybrid,yes,selected,yes,company_career_page
+cred,kolkata,product,data analyst,28.4,hybrid,no,not_applied,no,company_career_page
+biocon,pune,it,intern,27.2,no,yes,rejected,yes,company_career_page
+paytm,noida,pharma,ml engineer,19.1,yes,yes,selected,conditional,company_career_page
+capgemini,delhi,it,ml engineer,27.9,no,no,not_applied,conditional,indeed
+capgemini,gurgaon,it,ml engineer,5.4,yes,no,not_applied,yes,indeed
+biocon,bangalore,consulting,data analyst,8.3,no,no,not_applied,conditional,referral
+deloitte,gurgaon,fintech,data analyst,4.2,hybrid,yes,rejected,yes,naukri
+tcs,gurgaon,research,software engineer,11.8,hybrid,yes,rejected,no,linkedin
+qualcomm,delhi,pharma,software engineer,13.5,hybrid,yes,pending,no,indeed
+cipla,kolkata,fintech,ml engineer,10.3,hybrid,no,not_applied,conditional,company_career_page
+amazon,kolkata,fintech,intern,25.4,hybrid,yes,pending,conditional,referral
+capgemini,gurgaon,pharma,data analyst,12.6,no,yes,rejected,conditional,indeed
+intel,delhi,fintech,business analyst,10.6,no,yes,pending,no,company_career_page
+qualcomm,hyderabad,consulting,ml engineer,17.7,hybrid,no,not_applied,yes,company_career_page
+qualcomm,mumbai,product,data scientist,6.8,yes,yes,selected,yes,naukri
+siemens,hyderabad,fintech,business analyst,24.7,hybrid,yes,pending,conditional,naukri
+hcl,kolkata,product,data scientist,5.0,hybrid,yes,selected,no,company_career_page
+google,gurgaon,it,business analyst,29.6,hybrid,yes,selected,no,company_career_page
+freshworks,noida,consulting,intern,23.9,hybrid,no,not_applied,no,indeed
+paytm,gurgaon,consulting,business analyst,8.4,no,yes,pending,no,naukri
+biocon,chennai,pharma,intern,3.1,hybrid,no,not_applied,conditional,company_career_page
+biocon,noida,research,data analyst,25.0,no,yes,rejected,no,referral
+cred,gurgaon,product,data analyst,22.1,yes,yes,rejected,conditional,company_career_page
+samsung,chennai,fintech,data analyst,22.7,no,no,not_applied,conditional,naukri
+deloitte,bangalore,fintech,data scientist,23.8,no,yes,pending,no,naukri
+tcs,delhi,fintech,ml engineer,5.0,no,yes,rejected,yes,referral
+deloitte,noida,fintech,data analyst,12.7,no,no,not_applied,conditional,company_career_page
+paytm,noida,consulting,data scientist,6.1,hybrid,yes,rejected,conditional,indeed
+qualcomm,bangalore,research,data analyst,26.3,no,yes,rejected,yes,linkedin
+biocon,kolkata,product,ml engineer,19.8,no,no,not_applied,no,naukri
+biocon,kolkata,it,ml engineer,11.9,no,yes,pending,conditional,linkedin
+sap,chennai,it,intern,4.7,hybrid,yes,selected,yes,company_career_page
+paytm,bangalore,product,software engineer,11.4,yes,yes,rejected,conditional,linkedin
+bosch,chennai,research,business analyst,11.8,no,no,not_applied,yes,indeed
+siemens,hyderabad,pharma,data scientist,22.7,yes,yes,rejected,conditional,naukri
+capgemini,chennai,consulting,data analyst,20.2,hybrid,yes,selected,conditional,referral
+phonepe,hyderabad,it,software engineer,27.0,no,no,not_applied,conditional,referral
+wipro,gurgaon,pharma,intern,15.7,yes,no,not_applied,no,linkedin
+deloitte,delhi,fintech,intern,6.2,hybrid,yes,rejected,yes,indeed
+intel,mumbai,consulting,software engineer,22.3,no,no,not_applied,no,indeed
+biocon,delhi,it,data scientist,23.5,no,no,not_applied,yes,naukri
+bosch,kolkata,it,ml engineer,18.2,no,no,not_applied,yes,naukri
+amazon,delhi,pharma,ml engineer,23.8,no,no,not_applied,conditional,linkedin
+tech mahindra,chennai,product,data analyst,16.3,hybrid,no,not_applied,no,indeed
+zoho,chennai,fintech,intern,17.1,hybrid,no,not_applied,no,linkedin
+wipro,mumbai,fintech,data scientist,14.5,hybrid,yes,rejected,conditional,indeed
+sap,noida,consulting,software engineer,3.7,no,no,not_applied,conditional,indeed
+oracle,delhi,fintech,intern,5.9,no,no,not_applied,no,company_career_page
+accenture,chennai,it,ml engineer,3.8,hybrid,yes,selected,yes,naukri
+biocon,gurgaon,pharma,software engineer,20.2,yes,yes,rejected,yes,referral
+google,mumbai,research,data analyst,11.5,hybrid,yes,rejected,yes,linkedin
+mindtree,mumbai,product,intern,16.7,hybrid,no,not_applied,yes,linkedin
+bosch,mumbai,fintech,business analyst,27.5,no,no,not_applied,yes,linkedin
+biocon,noida,it,data analyst,9.7,no,no,not_applied,yes,indeed
+intel,bangalore,product,data scientist,14.1,hybrid,no,not_applied,yes,company_career_page
+accenture,gurgaon,consulting,business analyst,23.4,hybrid,yes,pending,no,naukri
+meesho,noida,consulting,ml engineer,9.2,no,no,not_applied,conditional,indeed
+infosys,hyderabad,research,data scientist,5.1,yes,no,not_applied,conditional,linkedin
+google,chennai,consulting,data scientist,10.8,yes,yes,selected,no,naukri
+samsung,noida,it,ml engineer,7.4,yes,no,not_applied,conditional,referral
+samsung,noida,research,data analyst,28.1,yes,no,not_applied,conditional,indeed
+qualcomm,chennai,it,business analyst,24.8,hybrid,yes,pending,yes,referral
+paytm,pune,it,data analyst,20.1,yes,no,not_applied,conditional,indeed
+meesho,mumbai,it,business analyst,26.5,no,no,not_applied,conditional,naukri
+biocon,gurgaon,fintech,software engineer,24.7,no,yes,pending,yes,naukri
+flipkart,delhi,pharma,software engineer,8.0,yes,yes,selected,conditional,indeed
+bosch,bangalore,pharma,intern,27.1,hybrid,yes,selected,no,indeed
+intel,noida,product,ml engineer,17.6,hybrid,no,not_applied,conditional,naukri
+wipro,noida,fintech,ml engineer,24.8,no,no,not_applied,conditional,linkedin
+phonepe,pune,fintech,ml engineer,27.2,hybrid,no,not_applied,no,naukri
+paytm,gurgaon,fintech,data analyst,11.6,yes,no,not_applied,no,referral
+accenture,kolkata,it,software engineer,6.0,hybrid,no,not_applied,no,linkedin
+amazon,gurgaon,consulting,ml engineer,9.2,no,no,not_applied,yes,company_career_page
+biocon,gurgaon,pharma,data scientist,14.5,no,no,not_applied,yes,linkedin
+intel,chennai,product,intern,25.1,no,yes,pending,no,linkedin
+microsoft,hyderabad,it,business analyst,26.2,hybrid,yes,rejected,conditional,referral
+tech mahindra,mumbai,fintech,business analyst,3.2,no,yes,rejected,conditional,company_career_page
+capgemini,chennai,consulting,software engineer,16.8,hybrid,yes,selected,no,naukri
+oracle,gurgaon,it,ml engineer,14.3,no,no,not_applied,conditional,indeed
+qualcomm,noida,fintech,data scientist,9.0,hybrid,no,not_applied,no,referral
+mindtree,gurgaon,fintech,business analyst,6.2,no,yes,pending,yes,indeed
+capgemini,chennai,it,business analyst,12.1,no,no,not_applied,conditional,naukri
+capgemini,pune,it,business analyst,28.5,yes,no,not_applied,yes,naukri
+accenture,gurgaon,it,business analyst,11.7,hybrid,yes,rejected,conditional,company_career_page
+wipro,noida,pharma,ml engineer,17.0,hybrid,no,not_applied,conditional,linkedin
+phonepe,delhi,consulting,intern,22.0,no,no,not_applied,conditional,naukri
+phonepe,gurgaon,consulting,data analyst,12.8,yes,yes,pending,conditional,referral
+microsoft,hyderabad,it,business analyst,29.2,hybrid,yes,rejected,yes,referral
+cred,bangalore,pharma,data analyst,29.0,yes,no,not_applied,no,referral
+deloitte,pune,consulting,data scientist,9.8,no,yes,selected,yes,linkedin
+siemens,kolkata,research,software engineer,16.4,yes,no,not_applied,conditional,company_career_page
+microsoft,noida,pharma,intern,11.1,no,no,not_applied,conditional,linkedin
+cred,noida,research,ml engineer,10.7,hybrid,yes,selected,no,referral
+bosch,mumbai,fintech,intern,4.0,hybrid,no,not_applied,no,referral
+amazon,kolkata,it,business analyst,19.5,yes,no,not_applied,conditional,referral
+bosch,mumbai,pharma,intern,16.6,yes,no,not_applied,no,linkedin
+bosch,bangalore,research,software engineer,4.4,no,no,not_applied,yes,indeed
+freshworks,delhi,research,data scientist,10.5,yes,no,not_applied,conditional,company_career_page
+intel,hyderabad,research,intern,27.5,yes,no,not_applied,no,linkedin
+bosch,delhi,product,intern,9.5,yes,no,not_applied,no,naukri
+google,chennai,consulting,data scientist,6.9,no,no,not_applied,yes,referral
+meesho,noida,research,ml engineer,16.2,no,yes,rejected,yes,company_career_page
+zoho,chennai,research,intern,29.6,hybrid,no,not_applied,conditional,referral
+wipro,kolkata,pharma,data analyst,9.5,hybrid,yes,rejected,no,referral
+bosch,kolkata,pharma,intern,21.1,yes,yes,rejected,yes,indeed
+cred,gurgaon,consulting,ml engineer,23.6,yes,yes,pending,no,referral
+intel,kolkata,product,data analyst,9.4,yes,yes,rejected,no,linkedin
+accenture,chennai,product,software engineer,22.7,no,no,not_applied,no,indeed
+deloitte,pune,research,business analyst,12.9,yes,no,not_applied,conditional,naukri
+biocon,bangalore,pharma,intern,20.1,yes,no,not_applied,no,company_career_page
+phonepe,delhi,research,data analyst,20.1,no,no,not_applied,yes,naukri
+biocon,chennai,fintech,data analyst,17.5,yes,yes,pending,conditional,indeed
+tcs,bangalore,product,ml engineer,5.4,yes,yes,selected,conditional,company_career_page
+bosch,chennai,pharma,data scientist,25.6,yes,yes,rejected,yes,company_career_page
+mindtree,mumbai,it,data scientist,11.7,hybrid,yes,selected,yes,referral
+freshworks,chennai,pharma,software engineer,8.0,yes,yes,rejected,yes,company_career_page
+flipkart,kolkata,it,software engineer,4.1,hybrid,yes,rejected,no,referral
+tech mahindra,hyderabad,consulting,business analyst,19.0,yes,yes,pending,conditional,indeed
+cipla,noida,it,intern,21.3,yes,no,not_applied,no,naukri
+qualcomm,hyderabad,research,business analyst,3.4,no,yes,selected,no,indeed
+ibm,hyderabad,pharma,data scientist,16.8,hybrid,no,not_applied,no,indeed
+tech mahindra,mumbai,consulting,business analyst,9.1,hybrid,no,not_applied,yes,linkedin
+phonepe,gurgaon,product,intern,20.4,no,no,not_applied,yes,naukri
+oracle,noida,fintech,business analyst,7.7,hybrid,yes,rejected,no,referral
+qualcomm,mumbai,product,ml engineer,21.7,hybrid,no,not_applied,yes,linkedin
+paytm,hyderabad,fintech,data analyst,13.4,yes,no,not_applied,yes,indeed
+infosys,gurgaon,pharma,software engineer,28.3,hybrid,yes,rejected,no,naukri
+phonepe,bangalore,consulting,ml engineer,6.7,no,no,not_applied,yes,indeed
+tech mahindra,chennai,research,data scientist,12.2,no,yes,selected,no,indeed
+sap,hyderabad,consulting,ml engineer,6.1,yes,no,not_applied,conditional,indeed
+siemens,gurgaon,consulting,data analyst,28.0,hybrid,no,not_applied,yes,company_career_page
+biocon,mumbai,pharma,ml engineer,26.7,yes,yes,selected,conditional,naukri
+wipro,pune,research,intern,10.0,yes,yes,pending,conditional,company_career_page
+capgemini,kolkata,pharma,business analyst,20.8,yes,no,not_applied,no,referral
+zoho,hyderabad,product,data analyst,25.1,yes,yes,pending,yes,referral
+cognizant,kolkata,consulting,business analyst,18.0,no,no,not_applied,no,company_career_page
+zoho,gurgaon,pharma,data analyst,17.3,no,yes,rejected,conditional,indeed
+hcl,gurgaon,pharma,intern,9.5,yes,yes,rejected,conditional,linkedin
+tcs,chennai,product,ml engineer,5.5,yes,no,not_applied,no,referral
+accenture,bangalore,research,business analyst,27.2,no,yes,selected,no,indeed
+samsung,chennai,consulting,software engineer,27.3,hybrid,no,not_applied,yes,naukri
+phonepe,bangalore,it,business analyst,20.1,no,yes,rejected,conditional,naukri
+bosch,kolkata,research,intern,12.2,no,no,not_applied,yes,naukri
+tcs,delhi,consulting,data scientist,12.4,no,no,not_applied,yes,naukri
+phonepe,hyderabad,fintech,data scientist,22.6,hybrid,no,not_applied,conditional,linkedin
+capgemini,mumbai,pharma,intern,27.2,yes,no,not_applied,yes,linkedin
+tech mahindra,hyderabad,consulting,software engineer,27.0,yes,no,not_applied,no,company_career_page
+microsoft,hyderabad,pharma,data scientist,24.1,yes,yes,pending,yes,linkedin
+google,noida,consulting,business analyst,20.3,hybrid,no,not_applied,conditional,indeed
+intel,delhi,pharma,intern,5.3,yes,no,not_applied,yes,naukri
+cognizant,mumbai,consulting,ml engineer,7.4,yes,no,not_applied,conditional,linkedin
+cipla,noida,it,business analyst,27.3,yes,no,not_applied,no,linkedin
+intel,hyderabad,consulting,software engineer,19.4,hybrid,no,not_applied,no,indeed
+mindtree,bangalore,consulting,business analyst,3.2,hybrid,yes,rejected,conditional,naukri
+tech mahindra,pune,fintech,data analyst,5.7,yes,no,not_applied,conditional,linkedin
+tech mahindra,pune,product,data analyst,20.9,hybrid,no,not_applied,no,indeed
+tech mahindra,pune,pharma,ml engineer,3.1,no,no,not_applied,no,referral
+qualcomm,bangalore,research,intern,7.3,no,yes,rejected,yes,indeed
+qualcomm,kolkata,pharma,ml engineer,17.8,hybrid,yes,rejected,yes,indeed
+qualcomm,pune,pharma,ml engineer,21.7,hybrid,no,not_applied,yes,indeed
+samsung,hyderabad,consulting,ml engineer,20.6,no,no,not_applied,yes,indeed
+wipro,kolkata,pharma,software engineer,9.1,yes,no,not_applied,no,company_career_page
+amazon,delhi,product,business analyst,22.2,yes,yes,selected,yes,referral
+phonepe,hyderabad,consulting,software engineer,9.4,hybrid,yes,pending,no,indeed
+ibm,kolkata,product,data scientist,11.8,yes,yes,pending,no,linkedin
+deloitte,delhi,research,intern,23.2,yes,no,not_applied,conditional,referral
+zoho,noida,consulting,data scientist,20.5,yes,no,not_applied,no,company_career_page
+sap,noida,pharma,business analyst,25.9,no,no,not_applied,yes,company_career_page
+freshworks,pune,it,ml engineer,20.8,hybrid,no,not_applied,no,indeed
+meesho,hyderabad,consulting,intern,18.3,yes,no,not_applied,yes,company_career_page
+biocon,noida,product,software engineer,5.5,no,yes,selected,no,referral
+meesho,bangalore,it,business analyst,12.9,no,no,not_applied,yes,naukri
+wipro,delhi,it,data scientist,10.2,no,yes,pending,conditional,referral
+freshworks,pune,it,data scientist,9.6,no,no,not_applied,conditional,company_career_page
+zoho,noida,consulting,business analyst,29.3,yes,yes,selected,no,company_career_page
+paytm,pune,research,software engineer,13.6,hybrid,no,not_applied,yes,referral
+microsoft,mumbai,it,data analyst,27.1,yes,no,not_applied,conditional,indeed
+cognizant,hyderabad,fintech,data analyst,20.0,hybrid,yes,pending,conditional,indeed
+microsoft,pune,fintech,ml engineer,24.5,yes,no,not_applied,yes,indeed
+deloitte,pune,research,intern,16.6,yes,no,not_applied,yes,indeed
+mindtree,gurgaon,consulting,software engineer,18.6,yes,no,not_applied,no,linkedin
+intel,kolkata,pharma,ml engineer,16.3,hybrid,yes,rejected,yes,referral
+microsoft,hyderabad,research,software engineer,8.3,no,yes,selected,no,indeed
+oracle,pune,fintech,intern,22.5,hybrid,no,not_applied,conditional,company_career_page
+freshworks,pune,research,data analyst,10.6,no,yes,rejected,yes,linkedin
+freshworks,chennai,pharma,data analyst,3.7,no,no,not_applied,conditional,naukri
+biocon,bangalore,product,intern,20.4,no,no,not_applied,yes,referral
+biocon,hyderabad,fintech,ml engineer,7.8,no,no,not_applied,no,referral
+google,noida,fintech,intern,28.4,no,no,not_applied,yes,naukri
+wipro,kolkata,product,software engineer,28.8,hybrid,no,not_applied,no,linkedin
+wipro,delhi,pharma,intern,27.7,no,no,not_applied,conditional,naukri
+google,noida,fintech,ml engineer,13.0,yes,no,not_applied,conditional,naukri
+biocon,bangalore,research,data analyst,3.4,hybrid,no,not_applied,no,indeed
+freshworks,pune,product,data analyst,28.1,hybrid,no,not_applied,yes,company_career_page
+wipro,chennai,pharma,intern,14.6,no,no,not_applied,conditional,linkedin
+siemens,pune,fintech,intern,29.1,no,no,not_applied,no,linkedin
+bosch,pune,pharma,software engineer,29.0,no,no,not_applied,conditional,referral
+microsoft,hyderabad,research,data analyst,26.0,yes,no,not_applied,conditional,naukri
+meesho,gurgaon,pharma,data analyst,11.0,no,no,not_applied,yes,indeed
+cipla,noida,it,data scientist,13.4,yes,yes,rejected,yes,naukri
+wipro,delhi,pharma,intern,26.0,hybrid,yes,pending,conditional,referral
+cred,mumbai,research,data scientist,11.6,hybrid,yes,rejected,conditional,company_career_page
+accenture,chennai,product,data scientist,7.6,no,yes,rejected,conditional,indeed
+sap,noida,product,software engineer,18.0,hybrid,yes,selected,no,naukri
+samsung,noida,fintech,software engineer,28.3,no,yes,selected,no,linkedin
+cognizant,noida,consulting,intern,21.8,no,yes,pending,conditional,indeed
+google,pune,consulting,business analyst,18.4,yes,yes,pending,yes,referral
+google,pune,research,ml engineer,5.6,yes,no,not_applied,conditional,referral
+phonepe,hyderabad,product,ml engineer,19.6,hybrid,no,not_applied,yes,referral
+siemens,gurgaon,consulting,data analyst,29.7,hybrid,yes,pending,conditional,company_career_page
+google,delhi,it,software engineer,6.8,yes,yes,selected,conditional,indeed
+biocon,chennai,fintech,software engineer,17.0,hybrid,yes,rejected,conditional,indeed
+cipla,mumbai,product,business analyst,26.7,hybrid,no,not_applied,no,naukri
+wipro,bangalore,fintech,data scientist,23.0,no,no,not_applied,no,company_career_page
+oracle,pune,research,ml engineer,21.8,no,no,not_applied,no,company_career_page
+zoho,delhi,consulting,software engineer,22.0,yes,no,not_applied,yes,naukri
+accenture,mumbai,product,business analyst,12.7,yes,yes,selected,no,naukri
+phonepe,kolkata,product,data scientist,10.9,no,no,not_applied,yes,company_career_page
+hcl,gurgaon,fintech,business analyst,24.9,no,no,not_applied,yes,linkedin
+capgemini,gurgaon,product,business analyst,24.9,yes,no,not_applied,yes,linkedin
+cipla,noida,research,software engineer,26.4,hybrid,no,not_applied,no,indeed
+tcs,hyderabad,product,business analyst,27.7,no,no,not_applied,no,referral
+infosys,kolkata,consulting,data analyst,16.8,hybrid,yes,rejected,conditional,referral
+wipro,kolkata,fintech,software engineer,16.5,hybrid,no,not_applied,conditional,indeed
+accenture,pune,fintech,data analyst,24.6,no,no,not_applied,conditional,referral
+zoho,pune,consulting,data scientist,20.5,hybrid,no,not_applied,conditional,linkedin
+infosys,bangalore,research,data scientist,22.0,no,no,not_applied,conditional,naukri
+ibm,gurgaon,pharma,data scientist,24.5,hybrid,no,not_applied,yes,naukri
+siemens,mumbai,pharma,software engineer,27.0,hybrid,no,not_applied,conditional,indeed
+cipla,noida,pharma,data analyst,12.1,no,yes,rejected,conditional,referral
+freshworks,bangalore,fintech,software engineer,13.1,no,yes,pending,yes,indeed
+hcl,pune,research,software engineer,5.5,hybrid,no,not_applied,yes,company_career_page
+infosys,hyderabad,it,data scientist,18.6,no,no,not_applied,no,company_career_page
+deloitte,chennai,consulting,business analyst,4.0,hybrid,no,not_applied,conditional,linkedin
+samsung,pune,product,software engineer,15.6,hybrid,no,not_applied,conditional,naukri
+tech mahindra,kolkata,product,ml engineer,17.7,no,no,not_applied,conditional,referral
+qualcomm,mumbai,fintech,software engineer,10.7,yes,yes,rejected,conditional,referral
+microsoft,mumbai,research,ml engineer,19.0,yes,no,not_applied,no,naukri
+sap,gurgaon,pharma,intern,3.8,no,yes,pending,conditional,indeed
+capgemini,kolkata,product,ml engineer,4.0,no,yes,rejected,conditional,linkedin
+sap,noida,pharma,intern,25.2,hybrid,no,not_applied,yes,company_career_page
+paytm,gurgaon,consulting,ml engineer,12.7,hybrid,no,not_applied,yes,linkedin
+siemens,chennai,it,data scientist,6.4,hybrid,yes,pending,yes,linkedin
+accenture,kolkata,research,ml engineer,17.1,no,yes,pending,yes,linkedin
+mindtree,pune,research,business analyst,23.8,no,no,not_applied,conditional,company_career_page
+zoho,mumbai,pharma,ml engineer,8.8,hybrid,yes,selected,conditional,indeed
+microsoft,gurgaon,research,intern,19.8,yes,yes,rejected,yes,linkedin
+paytm,kolkata,product,business analyst,5.3,hybrid,no,not_applied,yes,linkedin
+cipla,hyderabad,pharma,ml engineer,4.4,no,no,not_applied,yes,indeed
+cognizant,mumbai,it,data scientist,17.3,no,yes,pending,no,referral
+samsung,pune,research,data analyst,17.6,no,no,not_applied,conditional,company_career_page
+google,kolkata,consulting,business analyst,20.2,no,yes,rejected,conditional,linkedin
+google,pune,pharma,business analyst,22.6,yes,yes,rejected,no,company_career_page
+cognizant,mumbai,pharma,ml engineer,29.3,hybrid,yes,rejected,conditional,referral
+samsung,chennai,research,data analyst,16.9,yes,no,not_applied,no,company_career_page
+capgemini,gurgaon,pharma,intern,11.7,hybrid,yes,pending,no,referral
+siemens,chennai,product,data scientist,24.5,no,yes,rejected,conditional,indeed
+sap,kolkata,consulting,intern,10.3,no,yes,selected,conditional,indeed
+phonepe,hyderabad,fintech,software engineer,14.9,hybrid,no,not_applied,yes,indeed
+accenture,bangalore,consulting,software engineer,5.1,yes,yes,selected,no,indeed
+cognizant,hyderabad,product,intern,3.7,hybrid,no,not_applied,yes,indeed
+cognizant,bangalore,product,business analyst,29.0,hybrid,no,not_applied,no,indeed
+infosys,gurgaon,research,business analyst,25.6,no,yes,rejected,no,linkedin
+flipkart,chennai,it,software engineer,21.8,yes,no,not_applied,no,linkedin
+mindtree,bangalore,fintech,data analyst,14.0,yes,no,not_applied,no,company_career_page
+zoho,pune,research,intern,7.7,hybrid,no,not_applied,no,naukri
+cognizant,kolkata,it,business analyst,7.2,hybrid,yes,pending,no,linkedin
+google,gurgaon,consulting,business analyst,9.8,yes,yes,selected,yes,referral
+cognizant,gurgaon,consulting,business analyst,17.8,no,yes,selected,no,referral
+ibm,mumbai,research,data scientist,22.3,yes,yes,pending,no,indeed
+zoho,bangalore,product,data scientist,20.8,yes,yes,pending,yes,naukri
+siemens,bangalore,research,data scientist,10.6,yes,no,not_applied,no,company_career_page
+mindtree,chennai,product,data analyst,28.8,hybrid,no,not_applied,yes,indeed
+oracle,delhi,pharma,data scientist,22.9,yes,yes,rejected,no,referral
+infosys,gurgaon,research,software engineer,18.0,yes,no,not_applied,conditional,naukri
+infosys,delhi,research,intern,19.5,no,no,not_applied,conditional,naukri
+deloitte,pune,fintech,ml engineer,14.3,yes,no,not_applied,yes,company_career_page
+cipla,pune,it,business analyst,9.7,hybrid,no,not_applied,no,indeed
+tech mahindra,pune,product,business analyst,12.6,no,yes,rejected,conditional,linkedin
+meesho,noida,it,ml engineer,23.5,hybrid,yes,selected,no,naukri
+qualcomm,bangalore,product,data analyst,3.4,hybrid,yes,rejected,yes,referral
+cipla,bangalore,product,data scientist,6.1,hybrid,yes,pending,no,company_career_page
+samsung,chennai,product,business analyst,4.2,hybrid,no,not_applied,no,naukri
+cognizant,gurgaon,pharma,intern,4.1,no,no,not_applied,no,indeed
+cred,noida,it,business analyst,26.1,hybrid,no,not_applied,no,company_career_page
+sap,delhi,it,business analyst,22.0,hybrid,yes,pending,yes,linkedin
+biocon,gurgaon,consulting,software engineer,15.8,hybrid,no,not_applied,no,company_career_page
+amazon,delhi,fintech,data scientist,5.6,hybrid,yes,rejected,conditional,referral
+biocon,noida,research,intern,16.3,hybrid,no,not_applied,no,company_career_page
+flipkart,delhi,product,data scientist,15.8,hybrid,no,not_applied,yes,indeed
+intel,bangalore,it,software engineer,7.7,yes,yes,selected,no,company_career_page
+paytm,chennai,research,data analyst,14.7,yes,yes,selected,conditional,naukri
+sap,bangalore,research,software engineer,13.8,hybrid,no,not_applied,conditional,naukri
+tcs,bangalore,consulting,software engineer,19.6,no,yes,selected,conditional,referral
+mindtree,mumbai,consulting,data analyst,20.1,hybrid,no,not_applied,yes,linkedin
+meesho,hyderabad,product,software engineer,4.2,yes,yes,pending,conditional,referral
+paytm,delhi,fintech,ml engineer,13.1,yes,no,not_applied,no,naukri
+bosch,chennai,product,intern,19.9,no,yes,pending,conditional,linkedin
+wipro,kolkata,fintech,business analyst,16.6,hybrid,no,not_applied,yes,linkedin
+samsung,pune,fintech,data analyst,26.1,no,no,not_applied,conditional,linkedin
+cred,gurgaon,product,data analyst,20.8,yes,no,not_applied,no,linkedin
+meesho,hyderabad,pharma,intern,7.4,hybrid,yes,selected,no,linkedin
+amazon,pune,fintech,intern,4.9,yes,no,not_applied,yes,indeed
+microsoft,kolkata,consulting,intern,20.3,no,no,not_applied,conditional,company_career_page
+freshworks,hyderabad,research,software engineer,3.7,no,yes,selected,no,company_career_page
+paytm,hyderabad,consulting,ml engineer,18.8,hybrid,no,not_applied,no,linkedin
+intel,mumbai,fintech,business analyst,28.4,yes,no,not_applied,conditional,naukri
+deloitte,pune,consulting,intern,18.5,hybrid,no,not_applied,yes,indeed
+cipla,chennai,it,intern,13.5,yes,no,not_applied,yes,naukri
+samsung,pune,fintech,intern,20.4,no,no,not_applied,yes,linkedin
+tcs,mumbai,pharma,business analyst,15.4,no,yes,selected,yes,company_career_page
+deloitte,noida,consulting,software engineer,17.7,hybrid,no,not_applied,yes,linkedin
+wipro,delhi,it,software engineer,28.4,hybrid,no,not_applied,no,linkedin
+cipla,kolkata,it,business analyst,13.4,hybrid,yes,pending,conditional,company_career_page
+qualcomm,kolkata,product,data scientist,29.0,no,no,not_applied,no,naukri
+ibm,hyderabad,fintech,data scientist,27.4,no,no,not_applied,no,naukri
+freshworks,hyderabad,pharma,ml engineer,8.3,yes,no,not_applied,conditional,indeed
+amazon,noida,product,data analyst,4.9,no,yes,rejected,no,indeed
+capgemini,delhi,pharma,business analyst,5.7,no,yes,rejected,no,indeed
+samsung,chennai,pharma,business analyst,3.5,yes,no,not_applied,no,referral
+flipkart,noida,product,software engineer,5.5,no,no,not_applied,no,naukri
+sap,hyderabad,product,software engineer,21.4,hybrid,yes,pending,conditional,linkedin
+flipkart,noida,product,intern,4.9,no,no,not_applied,conditional,linkedin
+paytm,kolkata,fintech,intern,11.6,yes,no,not_applied,yes,referral
+qualcomm,pune,fintech,intern,25.8,no,yes,rejected,conditional,naukri
+bosch,kolkata,consulting,software engineer,3.6,hybrid,no,not_applied,conditional,linkedin
+freshworks,delhi,consulting,intern,25.0,hybrid,yes,selected,yes,referral
+google,bangalore,research,software engineer,10.6,hybrid,no,not_applied,no,naukri
+accenture,bangalore,pharma,data analyst,6.2,yes,yes,rejected,no,naukri
+cognizant,gurgaon,pharma,data scientist,21.8,yes,no,not_applied,yes,referral
+deloitte,hyderabad,research,data analyst,20.0,yes,no,not_applied,no,referral
+cognizant,chennai,fintech,software engineer,26.7,no,no,not_applied,yes,naukri
+flipkart,noida,it,ml engineer,22.8,no,yes,pending,yes,linkedin
+phonepe,delhi,it,intern,24.7,hybrid,yes,pending,yes,indeed
+google,gurgaon,pharma,data scientist,10.6,hybrid,no,not_applied,no,company_career_page
+freshworks,kolkata,product,intern,7.8,yes,no,not_applied,no,linkedin
+flipkart,chennai,consulting,business analyst,23.3,no,no,not_applied,yes,company_career_page
+amazon,mumbai,it,intern,24.8,hybrid,yes,pending,yes,referral
+oracle,chennai,it,business analyst,29.7,no,no,not_applied,conditional,referral
+siemens,kolkata,fintech,software engineer,14.1,hybrid,yes,rejected,no,naukri
+siemens,pune,research,intern,13.0,no,yes,pending,yes,referral
+accenture,chennai,it,ml engineer,24.0,yes,no,not_applied,conditional,company_career_page
+tech mahindra,kolkata,consulting,business analyst,12.2,yes,no,not_applied,no,company_career_page
+hcl,gurgaon,research,intern,28.1,yes,yes,rejected,no,company_career_page
+google,delhi,consulting,business analyst,26.2,yes,no,not_applied,yes,naukri
+ibm,chennai,consulting,business analyst,14.6,hybrid,no,not_applied,no,naukri
+deloitte,noida,product,business analyst,23.3,yes,yes,selected,no,linkedin
+biocon,chennai,pharma,software engineer,23.4,yes,no,not_applied,conditional,naukri
+mindtree,gurgaon,consulting,data analyst,5.8,yes,no,not_applied,conditional,referral
+mindtree,bangalore,fintech,intern,27.4,hybrid,yes,rejected,yes,company_career_page
+cipla,bangalore,pharma,business analyst,16.6,no,yes,rejected,yes,company_career_page
+amazon,delhi,consulting,intern,25.3,hybrid,no,not_applied,yes,indeed
+ibm,chennai,it,data scientist,11.6,hybrid,no,not_applied,conditional,referral
+siemens,gurgaon,pharma,data scientist,27.2,hybrid,no,not_applied,no,indeed
+biocon,gurgaon,it,intern,13.5,yes,no,not_applied,yes,referral
+phonepe,pune,product,intern,3.3,yes,yes,pending,no,company_career_page
+zoho,kolkata,product,business analyst,27.4,hybrid,no,not_applied,conditional,naukri
+capgemini,noida,research,data analyst,5.5,yes,no,not_applied,conditional,referral
+samsung,delhi,fintech,business analyst,11.6,no,yes,pending,yes,naukri
+intel,delhi,consulting,data analyst,28.7,no,yes,rejected,yes,naukri
+biocon,delhi,pharma,ml engineer,28.7,hybrid,yes,pending,no,referral
+cred,bangalore,it,data analyst,18.5,hybrid,no,not_applied,yes,linkedin
+meesho,pune,fintech,business analyst,20.1,yes,no,not_applied,yes,company_career_page
+cred,mumbai,pharma,data scientist,15.1,yes,no,not_applied,no,linkedin
+sap,pune,fintech,data analyst,10.9,hybrid,no,not_applied,conditional,company_career_page
+deloitte,hyderabad,it,intern,11.9,yes,yes,rejected,yes,company_career_page
+bosch,chennai,research,software engineer,21.2,no,yes,selected,conditional,referral
+paytm,hyderabad,research,business analyst,23.3,yes,no,not_applied,yes,company_career_page
+capgemini,hyderabad,it,intern,24.4,yes,no,not_applied,no,referral
+ibm,kolkata,research,data scientist,24.3,hybrid,yes,selected,conditional,indeed
+tcs,pune,pharma,business analyst,5.5,hybrid,yes,pending,conditional,company_career_page
+meesho,kolkata,research,software engineer,16.3,no,yes,selected,yes,company_career_page
+zoho,hyderabad,research,software engineer,4.6,no,no,not_applied,no,referral
+freshworks,pune,pharma,data scientist,17.8,hybrid,yes,selected,conditional,indeed
+siemens,mumbai,it,intern,14.9,hybrid,no,not_applied,yes,indeed
+siemens,gurgaon,research,data scientist,27.0,no,no,not_applied,conditional,linkedin
+freshworks,chennai,fintech,business analyst,12.5,yes,yes,rejected,conditional,indeed
+wipro,gurgaon,pharma,data analyst,6.2,no,yes,rejected,conditional,naukri
+sap,gurgaon,product,intern,6.9,no,yes,selected,conditional,linkedin
+tcs,mumbai,it,data scientist,23.6,yes,no,not_applied,conditional,referral
+intel,gurgaon,fintech,business analyst,19.7,hybrid,no,not_applied,yes,indeed
+mindtree,pune,it,ml engineer,5.7,no,yes,pending,yes,company_career_page
+mindtree,delhi,consulting,business analyst,5.3,hybrid,yes,rejected,conditional,naukri
+flipkart,chennai,product,data analyst,21.9,yes,no,not_applied,yes,naukri
+siemens,bangalore,research,ml engineer,5.0,hybrid,yes,selected,yes,company_career_page
+samsung,bangalore,fintech,data scientist,25.2,no,no,not_applied,yes,referral
+ibm,mumbai,it,intern,22.1,yes,no,not_applied,no,referral
+tech mahindra,hyderabad,research,ml engineer,5.2,hybrid,yes,rejected,no,indeed
+sap,bangalore,consulting,business analyst,5.3,yes,no,not_applied,yes,referral
+zoho,hyderabad,research,software engineer,29.6,hybrid,yes,selected,conditional,indeed
+tcs,bangalore,product,data analyst,13.1,yes,no,not_applied,no,naukri
+meesho,pune,it,data scientist,13.0,hybrid,no,not_applied,yes,referral
+microsoft,kolkata,pharma,intern,24.9,no,yes,pending,no,linkedin
+tech mahindra,bangalore,product,data scientist,28.6,hybrid,yes,rejected,yes,naukri
+phonepe,mumbai,pharma,ml engineer,29.6,yes,no,not_applied,yes,referral
+amazon,mumbai,pharma,software engineer,23.3,hybrid,yes,rejected,no,indeed
+hcl,chennai,consulting,intern,13.2,yes,yes,selected,no,linkedin
+microsoft,gurgaon,research,ml engineer,5.3,hybrid,yes,rejected,yes,naukri
+phonepe,mumbai,product,data analyst,24.0,hybrid,yes,rejected,no,linkedin
+ibm,mumbai,it,data analyst,18.1,yes,no,not_applied,conditional,referral
+cognizant,hyderabad,it,software engineer,14.5,hybrid,yes,pending,no,linkedin
+bosch,bangalore,research,business analyst,27.5,yes,yes,rejected,no,referral
+meesho,kolkata,research,intern,6.0,no,no,not_applied,no,referral
+microsoft,hyderabad,product,data scientist,16.3,hybrid,yes,selected,yes,company_career_page
+cognizant,noida,fintech,ml engineer,3.3,yes,no,not_applied,yes,naukri
+cipla,noida,it,ml engineer,15.7,yes,yes,pending,no,indeed
+infosys,chennai,product,ml engineer,4.5,yes,yes,rejected,no,indeed
+infosys,mumbai,product,ml engineer,6.2,yes,no,not_applied,no,indeed
+flipkart,gurgaon,it,data scientist,6.2,no,yes,selected,yes,linkedin
+infosys,chennai,product,data scientist,20.5,no,no,not_applied,conditional,linkedin
+bosch,mumbai,it,data analyst,23.1,yes,yes,pending,no,company_career_page
+wipro,delhi,it,data analyst,18.8,no,yes,selected,conditional,naukri
+paytm,kolkata,it,business analyst,29.0,no,no,not_applied,yes,referral
+amazon,pune,pharma,ml engineer,13.1,no,yes,selected,conditional,indeed
+siemens,chennai,pharma,intern,10.7,no,no,not_applied,conditional,naukri
+infosys,hyderabad,fintech,ml engineer,26.5,yes,no,not_applied,yes,indeed
+microsoft,gurgaon,fintech,data analyst,9.0,hybrid,no,not_applied,no,indeed
+freshworks,noida,consulting,ml engineer,29.0,hybrid,no,not_applied,no,referral
+google,bangalore,consulting,ml engineer,3.3,yes,yes,rejected,yes,naukri
+tech mahindra,delhi,product,software engineer,29.2,yes,yes,selected,conditional,company_career_page
+biocon,gurgaon,it,intern,4.2,yes,no,not_applied,no,company_career_page
+google,chennai,pharma,software engineer,27.1,hybrid,no,not_applied,conditional,linkedin
+samsung,delhi,consulting,software engineer,17.2,yes,yes,rejected,conditional,referral
+google,noida,it,data analyst,29.8,yes,yes,pending,yes,linkedin
+tech mahindra,noida,pharma,data analyst,5.0,hybrid,yes,selected,no,company_career_page
+meesho,delhi,it,data analyst,18.0,yes,yes,selected,conditional,referral
+wipro,delhi,research,intern,29.2,no,yes,rejected,no,referral
+ibm,pune,fintech,intern,17.1,hybrid,no,not_applied,conditional,referral
+google,gurgaon,consulting,intern,20.0,no,yes,pending,conditional,company_career_page
+capgemini,mumbai,research,intern,21.8,no,yes,selected,conditional,linkedin
+samsung,kolkata,it,software engineer,15.3,yes,no,not_applied,conditional,company_career_page
+intel,hyderabad,product,business analyst,19.9,no,yes,selected,no,referral
+google,hyderabad,research,intern,18.8,hybrid,no,not_applied,no,linkedin
+biocon,chennai,research,data scientist,27.3,yes,no,not_applied,no,linkedin
+flipkart,bangalore,fintech,data analyst,4.2,no,no,not_applied,yes,naukri
+hcl,kolkata,consulting,ml engineer,10.6,no,yes,rejected,conditional,company_career_page
+google,noida,it,data analyst,28.7,no,yes,rejected,no,linkedin
+wipro,delhi,fintech,data scientist,27.0,yes,yes,pending,yes,referral
+siemens,noida,it,intern,15.3,no,yes,pending,no,company_career_page
+infosys,hyderabad,product,ml engineer,19.7,yes,no,not_applied,conditional,indeed
+flipkart,gurgaon,research,ml engineer,10.5,no,no,not_applied,yes,linkedin
+infosys,kolkata,consulting,software engineer,8.1,no,yes,selected,no,linkedin
+deloitte,hyderabad,research,ml engineer,15.5,hybrid,no,not_applied,yes,linkedin
+tcs,chennai,research,data scientist,12.5,no,yes,rejected,yes,referral
+freshworks,kolkata,fintech,business analyst,18.8,hybrid,no,not_applied,yes,indeed
+capgemini,pune,fintech,ml engineer,5.1,no,yes,rejected,yes,referral
+cognizant,noida,product,ml engineer,29.3,no,yes,selected,conditional,linkedin
+wipro,delhi,fintech,software engineer,29.6,hybrid,yes,pending,yes,naukri
+paytm,gurgaon,consulting,business analyst,21.9,hybrid,no,not_applied,conditional,company_career_page
+hcl,mumbai,fintech,data analyst,17.5,hybrid,yes,pending,conditional,indeed
+freshworks,pune,fintech,data analyst,11.4,yes,yes,selected,yes,company_career_page
+infosys,kolkata,research,data analyst,25.0,no,yes,pending,yes,indeed
+biocon,delhi,it,intern,21.5,yes,no,not_applied,conditional,naukri
+mindtree,delhi,consulting,ml engineer,7.4,no,yes,pending,conditional,indeed
+tech mahindra,kolkata,fintech,data analyst,27.6,yes,yes,pending,conditional,indeed
+zoho,hyderabad,consulting,data analyst,25.2,yes,no,not_applied,conditional,referral
+cred,kolkata,fintech,ml engineer,28.6,hybrid,no,not_applied,conditional,indeed
+hcl,bangalore,pharma,data scientist,22.6,no,yes,pending,conditional,naukri
+infosys,kolkata,research,ml engineer,19.6,yes,yes,pending,no,referral
+cred,delhi,pharma,data analyst,14.3,no,no,not_applied,no,naukri
+phonepe,hyderabad,product,data scientist,28.2,no,no,not_applied,no,referral
+flipkart,kolkata,research,software engineer,26.4,yes,yes,rejected,yes,naukri
+flipkart,noida,pharma,software engineer,4.2,yes,yes,selected,no,indeed
+capgemini,pune,consulting,software engineer,3.7,yes,yes,selected,yes,linkedin
+microsoft,bangalore,it,business analyst,13.2,no,yes,rejected,no,naukri
+tech mahindra,kolkata,it,intern,24.9,hybrid,yes,selected,no,naukri
+siemens,noida,fintech,data scientist,29.7,hybrid,no,not_applied,no,company_career_page
+paytm,mumbai,research,intern,7.1,yes,no,not_applied,yes,naukri
+infosys,pune,product,software engineer,19.0,yes,yes,pending,yes,referral
+intel,kolkata,it,software engineer,13.3,hybrid,yes,rejected,yes,company_career_page
+siemens,bangalore,pharma,data scientist,29.2,hybrid,no,not_applied,conditional,referral
+deloitte,kolkata,fintech,ml engineer,25.7,no,yes,rejected,no,indeed
+paytm,kolkata,it,software engineer,25.6,yes,no,not_applied,conditional,indeed
+siemens,mumbai,research,ml engineer,15.7,yes,no,not_applied,yes,referral
+biocon,delhi,pharma,ml engineer,14.2,hybrid,no,not_applied,yes,company_career_page
+tech mahindra,chennai,consulting,data analyst,10.4,no,no,not_applied,conditional,company_career_page
+flipkart,bangalore,fintech,intern,4.5,no,no,not_applied,no,naukri
+capgemini,bangalore,research,software engineer,26.3,hybrid,yes,rejected,conditional,company_career_page
+qualcomm,gurgaon,fintech,intern,24.9,hybrid,no,not_applied,conditional,referral
+phonepe,pune,consulting,intern,30.0,yes,no,not_applied,yes,naukri
+ibm,mumbai,consulting,intern,29.9,yes,no,not_applied,conditional,linkedin
+microsoft,delhi,research,data scientist,18.0,no,no,not_applied,no,referral
+biocon,mumbai,it,business analyst,23.8,no,yes,pending,conditional,indeed
+siemens,hyderabad,product,business analyst,28.5,hybrid,yes,pending,no,indeed
+cipla,kolkata,product,data analyst,25.9,yes,yes,rejected,no,indeed
+cred,noida,pharma,data scientist,9.7,hybrid,yes,selected,no,referral
+intel,pune,research,ml engineer,15.2,yes,yes,rejected,no,company_career_page
+zoho,pune,product,software engineer,6.5,no,yes,selected,conditional,naukri
+intel,kolkata,fintech,business analyst,28.8,no,no,not_applied,yes,linkedin
+mindtree,chennai,pharma,intern,19.4,yes,no,not_applied,conditional,company_career_page
+tcs,bangalore,research,intern,9.2,yes,yes,pending,no,referral
+ibm,hyderabad,consulting,business analyst,21.1,hybrid,no,not_applied,yes,linkedin
+paytm,bangalore,pharma,ml engineer,19.7,no,no,not_applied,no,company_career_page
+oracle,noida,product,ml engineer,12.7,yes,no,not_applied,yes,company_career_page
+microsoft,pune,research,data scientist,6.1,yes,yes,selected,no,linkedin
+capgemini,mumbai,consulting,software engineer,21.1,yes,yes,pending,yes,linkedin
+infosys,hyderabad,fintech,business analyst,17.0,no,yes,pending,no,naukri
+samsung,pune,research,data scientist,23.9,hybrid,yes,rejected,no,linkedin
+qualcomm,gurgaon,consulting,ml engineer,17.0,hybrid,yes,rejected,yes,indeed
+flipkart,hyderabad,it,ml engineer,26.0,yes,no,not_applied,yes,indeed
+amazon,mumbai,product,software engineer,17.9,no,no,not_applied,no,company_career_page
+infosys,gurgaon,product,business analyst,18.1,hybrid,no,not_applied,no,company_career_page
+tcs,bangalore,it,intern,26.7,yes,no,not_applied,yes,linkedin
+zoho,gurgaon,research,data analyst,13.9,hybrid,yes,rejected,conditional,company_career_page
+cognizant,mumbai,fintech,ml engineer,6.6,yes,yes,selected,yes,referral
+sap,delhi,research,business analyst,3.8,yes,yes,selected,yes,company_career_page
+qualcomm,pune,pharma,ml engineer,23.4,no,no,not_applied,conditional,linkedin
+sap,delhi,it,data scientist,19.7,no,no,not_applied,no,referral
+paytm,kolkata,fintech,intern,22.0,no,yes,selected,yes,linkedin
+phonepe,pune,fintech,data analyst,8.8,hybrid,no,not_applied,conditional,naukri
+google,kolkata,consulting,ml engineer,6.7,yes,yes,rejected,no,linkedin
+cred,kolkata,it,business analyst,3.4,yes,no,not_applied,conditional,referral
+tcs,gurgaon,consulting,intern,12.5,hybrid,yes,pending,no,indeed
+tech mahindra,hyderabad,research,business analyst,18.9,hybrid,yes,rejected,no,naukri
+ibm,gurgaon,it,software engineer,13.6,yes,yes,pending,no,naukri
+phonepe,pune,fintech,data analyst,14.8,no,yes,rejected,no,linkedin
+tech mahindra,chennai,research,software engineer,27.4,no,no,not_applied,yes,linkedin
+cognizant,noida,fintech,software engineer,12.4,yes,no,not_applied,no,referral
+accenture,noida,research,intern,16.9,yes,yes,rejected,no,linkedin
+mindtree,gurgaon,it,data analyst,24.2,hybrid,no,not_applied,conditional,indeed
+amazon,noida,pharma,ml engineer,13.7,yes,yes,rejected,no,indeed
+zoho,noida,research,intern,19.8,no,no,not_applied,yes,linkedin
+zoho,chennai,pharma,data analyst,26.3,no,no,not_applied,conditional,indeed
+sap,hyderabad,product,data analyst,28.6,no,yes,pending,conditional,naukri
+accenture,mumbai,product,software engineer,7.0,yes,yes,rejected,yes,naukri
+paytm,chennai,pharma,intern,28.0,yes,no,not_applied,yes,indeed
+accenture,noida,research,business analyst,16.3,hybrid,yes,rejected,yes,indeed
+flipkart,bangalore,fintech,software engineer,10.0,hybrid,no,not_applied,conditional,company_career_page
+samsung,pune,product,intern,15.4,yes,no,not_applied,conditional,indeed
+siemens,delhi,fintech,software engineer,29.5,no,yes,rejected,no,referral
+cipla,noida,product,data scientist,16.3,no,no,not_applied,conditional,indeed
+phonepe,delhi,research,intern,11.9,hybrid,yes,selected,yes,indeed
+samsung,mumbai,pharma,intern,20.1,hybrid,yes,pending,conditional,company_career_page
+tech mahindra,gurgaon,research,intern,9.5,no,yes,rejected,conditional,naukri
+bosch,kolkata,research,intern,5.0,hybrid,no,not_applied,no,linkedin
+tech mahindra,hyderabad,fintech,data analyst,6.5,yes,yes,pending,yes,company_career_page
+biocon,pune,research,ml engineer,6.5,no,yes,selected,conditional,referral
+amazon,gurgaon,pharma,data analyst,7.1,no,yes,pending,conditional,indeed
+phonepe,chennai,research,intern,6.7,hybrid,no,not_applied,yes,indeed
+freshworks,mumbai,research,intern,20.3,yes,no,not_applied,no,naukri
+freshworks,delhi,it,software engineer,7.9,yes,no,not_applied,yes,indeed
+phonepe,noida,research,data scientist,12.3,hybrid,no,not_applied,conditional,indeed
+flipkart,chennai,product,intern,27.2,no,no,not_applied,yes,linkedin
+google,pune,consulting,intern,15.8,yes,no,not_applied,yes,naukri
+biocon,gurgaon,product,ml engineer,21.0,yes,no,not_applied,yes,referral
+cognizant,pune,product,data analyst,7.7,no,yes,pending,conditional,referral
+hcl,gurgaon,it,ml engineer,8.2,hybrid,no,not_applied,conditional,company_career_page
+google,gurgaon,consulting,data analyst,4.1,yes,no,not_applied,conditional,indeed
+capgemini,hyderabad,product,ml engineer,7.6,yes,no,not_applied,no,referral
+cipla,chennai,consulting,software engineer,10.5,no,yes,selected,conditional,referral
+cognizant,chennai,consulting,intern,7.8,hybrid,yes,selected,conditional,referral
+capgemini,hyderabad,pharma,business analyst,5.4,hybrid,no,not_applied,yes,indeed
+paytm,delhi,consulting,software engineer,6.3,no,no,not_applied,yes,referral
+cred,chennai,consulting,ml engineer,15.4,yes,yes,selected,conditional,indeed
+tcs,hyderabad,research,data scientist,8.6,hybrid,yes,pending,no,linkedin
+amazon,gurgaon,research,intern,12.8,no,yes,pending,conditional,company_career_page
+tcs,noida,pharma,intern,16.6,yes,yes,selected,yes,company_career_page
+freshworks,mumbai,it,software engineer,21.6,hybrid,yes,rejected,no,naukri
+cognizant,kolkata,pharma,business analyst,4.1,yes,no,not_applied,conditional,linkedin
+mindtree,bangalore,research,intern,24.6,hybrid,yes,pending,conditional,linkedin
+samsung,hyderabad,consulting,ml engineer,20.0,yes,no,not_applied,conditional,referral
+siemens,hyderabad,fintech,ml engineer,5.2,no,no,not_applied,conditional,linkedin
+hcl,pune,product,software engineer,26.6,yes,no,not_applied,conditional,referral
+intel,pune,research,ml engineer,27.9,hybrid,no,not_applied,yes,indeed
+phonepe,gurgaon,it,data scientist,4.6,yes,yes,pending,conditional,naukri
+mindtree,gurgaon,pharma,data analyst,10.5,yes,no,not_applied,yes,naukri
+cred,gurgaon,product,data scientist,24.8,yes,yes,pending,no,company_career_page
+accenture,pune,consulting,intern,23.2,yes,no,not_applied,conditional,indeed
+wipro,mumbai,it,intern,8.0,no,yes,selected,conditional,indeed
+hcl,delhi,product,ml engineer,8.7,hybrid,yes,selected,no,indeed
+wipro,chennai,fintech,ml engineer,13.0,no,no,not_applied,conditional,referral
+samsung,pune,consulting,software engineer,16.1,no,no,not_applied,no,company_career_page
+tcs,delhi,product,data scientist,19.7,hybrid,no,not_applied,no,referral
+ibm,delhi,fintech,business analyst,13.0,no,no,not_applied,no,naukri
+mindtree,hyderabad,research,data scientist,15.5,hybrid,yes,rejected,yes,indeed
+amazon,mumbai,research,intern,23.2,yes,yes,selected,conditional,linkedin
+paytm,kolkata,product,software engineer,4.0,yes,no,not_applied,conditional,indeed
+hcl,pune,fintech,ml engineer,9.8,yes,no,not_applied,yes,naukri
+tech mahindra,gurgaon,fintech,data analyst,22.3,no,yes,pending,yes,indeed
+qualcomm,pune,product,software engineer,27.2,no,yes,selected,conditional,indeed
+qualcomm,pune,research,intern,16.8,no,no,not_applied,yes,company_career_page
+zoho,noida,it,data scientist,17.4,no,no,not_applied,yes,linkedin
+qualcomm,chennai,pharma,software engineer,5.9,no,no,not_applied,no,linkedin
+infosys,delhi,research,data analyst,15.1,hybrid,no,not_applied,conditional,referral
+bosch,gurgaon,product,software engineer,17.4,no,no,not_applied,no,indeed
+intel,hyderabad,pharma,software engineer,9.5,no,yes,pending,no,referral
+paytm,delhi,fintech,business analyst,10.3,hybrid,yes,pending,yes,naukri
+google,chennai,consulting,data analyst,13.2,hybrid,no,not_applied,yes,company_career_page
+google,pune,consulting,ml engineer,3.5,hybrid,yes,pending,yes,naukri
+freshworks,delhi,it,intern,11.7,no,no,not_applied,no,company_career_page
+bosch,pune,fintech,intern,8.7,yes,yes,selected,yes,indeed
+bosch,pune,research,data scientist,11.8,hybrid,yes,pending,yes,linkedin
+google,mumbai,consulting,data scientist,6.2,no,yes,pending,conditional,referral
+wipro,chennai,consulting,business analyst,27.0,no,no,not_applied,yes,company_career_page
+paytm,kolkata,product,software engineer,19.0,hybrid,yes,pending,conditional,indeed
+biocon,pune,research,intern,21.3,no,no,not_applied,conditional,indeed
+wipro,chennai,fintech,business analyst,24.3,yes,yes,selected,yes,indeed
+phonepe,gurgaon,fintech,intern,16.5,yes,yes,selected,no,indeed
+siemens,bangalore,consulting,software engineer,5.3,yes,yes,rejected,conditional,company_career_page
+cred,gurgaon,research,data analyst,17.5,hybrid,no,not_applied,conditional,naukri
+sap,bangalore,consulting,intern,18.8,no,yes,rejected,no,referral
+bosch,hyderabad,product,business analyst,23.1,no,no,not_applied,yes,linkedin
+cipla,gurgaon,pharma,business analyst,14.7,yes,yes,pending,conditional,linkedin
+bosch,gurgaon,consulting,data analyst,6.4,yes,no,not_applied,conditional,company_career_page
+samsung,delhi,pharma,business analyst,10.7,yes,yes,rejected,conditional,indeed
+biocon,mumbai,fintech,software engineer,12.8,hybrid,no,not_applied,conditional,referral
+qualcomm,kolkata,fintech,data scientist,20.4,hybrid,no,not_applied,yes,referral
+mindtree,gurgaon,pharma,business analyst,18.4,no,no,not_applied,conditional,naukri
+flipkart,pune,it,intern,12.6,hybrid,yes,rejected,conditional,company_career_page
+accenture,chennai,fintech,software engineer,29.6,no,yes,selected,no,linkedin
+freshworks,hyderabad,fintech,data scientist,19.4,hybrid,no,not_applied,yes,linkedin
+biocon,chennai,it,ml engineer,9.4,hybrid,yes,pending,no,naukri
+siemens,gurgaon,research,ml engineer,5.7,hybrid,yes,selected,conditional,naukri
+cognizant,bangalore,research,data scientist,7.1,hybrid,no,not_applied,yes,linkedin
+freshworks,gurgaon,research,software engineer,9.6,yes,yes,pending,yes,referral
+microsoft,bangalore,it,data scientist,7.3,no,no,not_applied,no,naukri
+capgemini,chennai,it,software engineer,8.0,hybrid,yes,selected,conditional,referral
+flipkart,gurgaon,pharma,software engineer,10.7,no,no,not_applied,yes,indeed
+amazon,noida,consulting,business analyst,7.7,yes,no,not_applied,yes,naukri
+tech mahindra,hyderabad,it,software engineer,27.2,hybrid,no,not_applied,no,linkedin
+freshworks,gurgaon,consulting,ml engineer,5.2,hybrid,no,not_applied,conditional,naukri
+capgemini,noida,pharma,data scientist,17.2,no,no,not_applied,conditional,linkedin
+hcl,hyderabad,it,ml engineer,14.1,no,yes,pending,conditional,company_career_page
+freshworks,delhi,pharma,business analyst,29.5,hybrid,yes,pending,no,company_career_page
+cipla,hyderabad,research,business analyst,6.0,hybrid,no,not_applied,yes,indeed
+meesho,pune,pharma,business analyst,13.7,no,yes,pending,no,company_career_page
+flipkart,chennai,research,business analyst,29.2,yes,yes,pending,yes,referral
+amazon,chennai,product,data scientist,26.4,hybrid,no,not_applied,yes,linkedin
+accenture,hyderabad,research,intern,25.1,no,yes,pending,yes,naukri
+sap,delhi,consulting,business analyst,10.0,no,no,not_applied,yes,indeed
+biocon,kolkata,consulting,data scientist,7.6,yes,yes,pending,no,naukri
+mindtree,bangalore,pharma,software engineer,21.1,no,yes,rejected,yes,indeed
+cognizant,delhi,it,intern,28.1,yes,yes,rejected,conditional,linkedin
+oracle,delhi,pharma,software engineer,18.0,yes,no,not_applied,yes,referral
+hcl,delhi,product,ml engineer,18.4,no,no,not_applied,yes,naukri
+samsung,delhi,fintech,ml engineer,10.6,no,no,not_applied,yes,indeed
+ibm,chennai,research,data analyst,23.8,no,yes,pending,no,naukri
+amazon,pune,product,intern,8.1,no,yes,selected,no,naukri
+ibm,gurgaon,research,software engineer,11.7,no,no,not_applied,no,referral
+mindtree,bangalore,it,business analyst,14.5,hybrid,yes,selected,yes,referral
+hcl,hyderabad,research,business analyst,16.7,no,no,not_applied,no,referral
+mindtree,gurgaon,pharma,ml engineer,9.5,yes,no,not_applied,yes,referral
+phonepe,chennai,consulting,software engineer,6.1,hybrid,yes,rejected,no,referral
+qualcomm,gurgaon,research,business analyst,19.5,no,yes,rejected,conditional,referral
+cognizant,pune,research,data scientist,10.8,no,no,not_applied,conditional,indeed
+bosch,kolkata,it,data analyst,18.7,yes,no,not_applied,yes,referral
+oracle,mumbai,pharma,intern,7.2,hybrid,no,not_applied,no,naukri
+zoho,delhi,consulting,intern,16.0,hybrid,no,not_applied,no,company_career_page
+google,bangalore,research,data scientist,17.4,yes,no,not_applied,conditional,linkedin
+amazon,pune,it,business analyst,4.4,yes,yes,rejected,conditional,linkedin
+tcs,kolkata,it,software engineer,12.1,yes,no,not_applied,conditional,company_career_page
+wipro,kolkata,product,ml engineer,6.6,yes,no,not_applied,no,company_career_page
+ibm,gurgaon,it,data scientist,4.7,yes,no,not_applied,no,naukri
+cognizant,gurgaon,consulting,ml engineer,29.7,no,yes,pending,conditional,company_career_page
+bosch,noida,research,intern,11.7,hybrid,no,not_applied,conditional,indeed
+cipla,delhi,consulting,business analyst,24.9,yes,yes,rejected,no,referral
+deloitte,mumbai,pharma,data scientist,9.9,yes,yes,pending,yes,referral
+cipla,noida,it,software engineer,21.4,hybrid,no,not_applied,no,referral
+tcs,kolkata,consulting,ml engineer,23.5,yes,yes,pending,no,company_career_page
+deloitte,gurgaon,fintech,business analyst,19.1,yes,yes,pending,conditional,naukri
+paytm,kolkata,pharma,data scientist,15.7,yes,no,not_applied,conditional,company_career_page
+tech mahindra,mumbai,research,ml engineer,14.1,hybrid,no,not_applied,no,company_career_page
+phonepe,hyderabad,product,data scientist,12.4,no,yes,pending,no,indeed
+cognizant,mumbai,consulting,intern,28.1,no,yes,rejected,yes,company_career_page
+infosys,gurgaon,product,data analyst,25.4,yes,no,not_applied,no,company_career_page
+samsung,noida,it,intern,29.1,yes,yes,selected,yes,naukri
+amazon,delhi,pharma,business analyst,6.4,no,no,not_applied,no,linkedin
+oracle,hyderabad,it,data scientist,22.7,no,no,not_applied,yes,indeed
+hcl,pune,pharma,data scientist,28.3,no,yes,selected,conditional,company_career_page
+capgemini,noida,research,data scientist,7.9,yes,yes,rejected,conditional,linkedin
+tech mahindra,chennai,fintech,business analyst,4.8,hybrid,no,not_applied,no,company_career_page
+intel,bangalore,consulting,intern,23.0,hybrid,yes,rejected,no,referral
+amazon,delhi,research,data analyst,18.5,yes,yes,selected,conditional,naukri
+oracle,bangalore,pharma,data scientist,25.7,hybrid,yes,rejected,yes,linkedin
+infosys,noida,consulting,intern,6.8,yes,no,not_applied,yes,company_career_page
+google,noida,research,data analyst,24.5,hybrid,no,not_applied,conditional,linkedin
+infosys,delhi,product,intern,8.4,hybrid,yes,selected,no,company_career_page
+oracle,gurgaon,pharma,intern,7.4,no,yes,selected,conditional,naukri
+sap,pune,it,ml engineer,7.4,no,no,not_applied,conditional,referral
+mindtree,noida,consulting,data scientist,25.0,yes,no,not_applied,no,naukri
+biocon,gurgaon,it,data scientist,21.0,hybrid,yes,rejected,no,referral
+mindtree,delhi,it,business analyst,17.1,hybrid,no,not_applied,conditional,company_career_page
+cred,bangalore,pharma,software engineer,12.7,hybrid,yes,rejected,conditional,linkedin
+qualcomm,gurgaon,product,business analyst,26.7,hybrid,no,not_applied,conditional,company_career_page
+siemens,mumbai,fintech,ml engineer,13.6,hybrid,no,not_applied,yes,linkedin
+tech mahindra,hyderabad,product,data analyst,25.0,yes,yes,selected,yes,naukri
+amazon,hyderabad,consulting,data analyst,14.9,hybrid,no,not_applied,conditional,naukri
+tech mahindra,mumbai,pharma,data analyst,13.2,yes,yes,selected,yes,naukri
+meesho,hyderabad,research,business analyst,15.5,yes,no,not_applied,conditional,naukri
+paytm,delhi,it,intern,11.1,hybrid,no,not_applied,conditional,linkedin
+flipkart,hyderabad,it,ml engineer,23.2,yes,yes,selected,conditional,company_career_page
+mindtree,kolkata,product,data scientist,16.6,hybrid,yes,pending,conditional,company_career_page
+mindtree,gurgaon,research,business analyst,9.3,yes,no,not_applied,conditional,naukri
+samsung,kolkata,product,data analyst,27.3,yes,no,not_applied,conditional,referral
+qualcomm,pune,consulting,software engineer,13.4,no,no,not_applied,no,indeed
+oracle,delhi,research,business analyst,17.7,no,no,not_applied,conditional,company_career_page
+bosch,gurgaon,fintech,data scientist,27.5,hybrid,no,not_applied,no,naukri
+cognizant,kolkata,research,data analyst,19.9,yes,no,not_applied,conditional,linkedin
+tech mahindra,pune,it,ml engineer,6.2,no,yes,selected,no,linkedin
+zoho,mumbai,consulting,software engineer,28.4,hybrid,yes,selected,yes,naukri
+sap,pune,pharma,data scientist,19.9,no,yes,selected,no,referral
+wipro,kolkata,product,software engineer,12.0,hybrid,yes,pending,no,naukri
+google,noida,research,intern,6.8,hybrid,yes,pending,conditional,referral
+infosys,kolkata,it,data analyst,24.4,no,no,not_applied,no,naukri
+meesho,hyderabad,research,data scientist,19.7,hybrid,yes,pending,conditional,naukri
+infosys,mumbai,it,software engineer,17.4,no,yes,rejected,conditional,company_career_page
+ibm,bangalore,research,intern,27.1,no,no,not_applied,conditional,indeed
+tech mahindra,hyderabad,fintech,data scientist,24.3,no,no,not_applied,yes,company_career_page
+oracle,hyderabad,consulting,business analyst,7.1,hybrid,yes,pending,no,referral
+wipro,kolkata,fintech,software engineer,11.4,hybrid,yes,selected,no,indeed
+amazon,noida,research,business analyst,9.7,hybrid,yes,pending,conditional,indeed
+microsoft,chennai,pharma,data analyst,23.1,no,no,not_applied,conditional,indeed
+wipro,hyderabad,fintech,intern,3.9,no,no,not_applied,no,company_career_page
+oracle,delhi,research,software engineer,18.4,yes,no,not_applied,yes,referral
+siemens,noida,product,software engineer,23.6,no,yes,selected,yes,referral
+ibm,hyderabad,research,data analyst,26.7,yes,yes,pending,yes,referral
+tcs,delhi,it,intern,12.2,no,no,not_applied,no,linkedin
+oracle,chennai,consulting,intern,25.2,yes,yes,pending,conditional,referral
+mindtree,noida,research,software engineer,6.0,yes,yes,rejected,conditional,indeed
+infosys,mumbai,it,data scientist,25.9,no,yes,pending,conditional,referral
+infosys,noida,it,intern,6.4,yes,no,not_applied,conditional,referral
+qualcomm,delhi,it,data analyst,13.7,no,no,not_applied,yes,naukri
+tech mahindra,hyderabad,fintech,ml engineer,24.5,hybrid,yes,selected,yes,indeed
+cognizant,gurgaon,it,intern,7.0,yes,yes,pending,no,referral
+hcl,kolkata,product,intern,9.2,yes,no,not_applied,conditional,referral
+sap,mumbai,consulting,data scientist,22.5,no,yes,pending,no,naukri
+cred,bangalore,pharma,software engineer,22.4,yes,yes,rejected,no,company_career_page
+wipro,kolkata,research,software engineer,20.3,hybrid,yes,rejected,yes,indeed
+ibm,kolkata,consulting,ml engineer,21.7,no,no,not_applied,conditional,company_career_page
+amazon,pune,consulting,software engineer,17.7,hybrid,yes,selected,no,indeed
+meesho,pune,product,business analyst,9.8,hybrid,yes,rejected,yes,indeed
+mindtree,hyderabad,pharma,data scientist,12.3,yes,yes,rejected,no,naukri
+cipla,noida,research,intern,7.9,hybrid,no,not_applied,yes,company_career_page
+accenture,pune,it,data scientist,27.5,hybrid,no,not_applied,conditional,indeed
+siemens,chennai,product,software engineer,18.8,yes,yes,rejected,yes,naukri
+ibm,gurgaon,fintech,software engineer,13.8,hybrid,no,not_applied,yes,naukri
+hcl,noida,product,data scientist,15.5,yes,yes,selected,no,linkedin
+meesho,mumbai,product,business analyst,28.6,hybrid,yes,selected,yes,company_career_page
+meesho,noida,fintech,software engineer,7.1,hybrid,no,not_applied,no,company_career_page
+deloitte,kolkata,consulting,data analyst,18.8,hybrid,no,not_applied,conditional,referral
+capgemini,gurgaon,research,software engineer,16.7,hybrid,yes,pending,yes,naukri
+cognizant,bangalore,consulting,data scientist,19.5,hybrid,no,not_applied,conditional,linkedin
+mindtree,kolkata,research,software engineer,3.5,yes,yes,rejected,no,naukri
+cred,mumbai,fintech,ml engineer,26.5,yes,no,not_applied,no,indeed
+meesho,bangalore,consulting,intern,28.2,yes,no,not_applied,conditional,naukri
+wipro,gurgaon,product,data analyst,18.3,hybrid,yes,rejected,no,referral
+cognizant,bangalore,fintech,data scientist,21.8,hybrid,yes,rejected,yes,referral
+oracle,pune,research,intern,27.9,yes,yes,selected,conditional,naukri
+intel,delhi,consulting,data analyst,22.1,hybrid,no,not_applied,conditional,indeed
+siemens,pune,consulting,business analyst,7.1,no,yes,selected,no,indeed
+phonepe,pune,product,data scientist,18.6,yes,yes,rejected,no,referral
+flipkart,noida,research,ml engineer,19.4,yes,yes,selected,yes,linkedin
+siemens,mumbai,fintech,data analyst,14.5,no,no,not_applied,conditional,linkedin
+siemens,noida,product,data scientist,22.9,hybrid,no,not_applied,no,naukri
+cognizant,hyderabad,consulting,software engineer,28.2,yes,yes,pending,no,indeed
+intel,gurgaon,it,data scientist,28.0,yes,yes,selected,conditional,referral
+infosys,pune,research,data analyst,15.2,hybrid,no,not_applied,no,linkedin
+infosys,hyderabad,product,business analyst,6.1,yes,no,not_applied,conditional,indeed
+bosch,gurgaon,fintech,data scientist,29.6,hybrid,no,not_applied,yes,linkedin
+zoho,mumbai,pharma,ml engineer,25.7,no,yes,rejected,conditional,linkedin
+cipla,noida,it,data scientist,6.4,hybrid,no,not_applied,no,indeed
+deloitte,gurgaon,research,data scientist,27.9,yes,yes,selected,conditional,indeed
+wipro,noida,research,intern,26.5,hybrid,no,not_applied,no,indeed
+phonepe,delhi,consulting,ml engineer,17.0,hybrid,no,not_applied,yes,indeed
+bosch,noida,research,software engineer,19.0,hybrid,no,not_applied,no,company_career_page
+cred,chennai,pharma,intern,13.8,yes,yes,selected,yes,naukri
+intel,hyderabad,product,intern,4.5,hybrid,no,not_applied,no,linkedin
+oracle,delhi,research,software engineer,12.1,yes,yes,pending,yes,referral
+biocon,hyderabad,pharma,ml engineer,24.7,hybrid,no,not_applied,yes,linkedin
+qualcomm,delhi,fintech,ml engineer,3.1,hybrid,yes,selected,yes,referral
+paytm,delhi,fintech,intern,12.0,no,yes,pending,yes,naukri
+ibm,noida,pharma,software engineer,13.8,no,no,not_applied,conditional,linkedin
+paytm,gurgaon,consulting,ml engineer,17.5,hybrid,no,not_applied,conditional,indeed
+tcs,chennai,research,software engineer,27.8,no,no,not_applied,yes,company_career_page
+biocon,bangalore,fintech,ml engineer,12.4,hybrid,yes,pending,conditional,naukri
+google,hyderabad,research,ml engineer,12.4,no,yes,rejected,no,linkedin
+hcl,chennai,fintech,ml engineer,22.9,no,yes,pending,no,company_career_page
+accenture,delhi,product,data analyst,15.2,yes,no,not_applied,conditional,linkedin
+freshworks,noida,product,software engineer,9.1,yes,no,not_applied,no,indeed
+cipla,delhi,it,data scientist,15.2,hybrid,yes,selected,conditional,linkedin
+cognizant,kolkata,consulting,intern,6.8,yes,yes,rejected,yes,indeed
+phonepe,hyderabad,fintech,ml engineer,7.8,yes,yes,pending,conditional,referral
+tcs,mumbai,product,intern,16.5,no,yes,selected,no,referral
+mindtree,delhi,research,business analyst,14.3,yes,no,not_applied,yes,company_career_page
+biocon,hyderabad,consulting,data analyst,27.7,hybrid,yes,selected,conditional,referral
+mindtree,delhi,product,ml engineer,12.8,hybrid,no,not_applied,conditional,company_career_page
+google,hyderabad,consulting,ml engineer,18.7,no,no,not_applied,yes,company_career_page
+tcs,noida,it,intern,20.1,yes,no,not_applied,yes,linkedin
+deloitte,kolkata,research,data scientist,3.4,hybrid,no,not_applied,conditional,referral
+cipla,delhi,research,data scientist,20.9,hybrid,yes,rejected,conditional,company_career_page
+wipro,noida,fintech,data analyst,7.8,no,no,not_applied,no,company_career_page
+microsoft,pune,pharma,software engineer,28.9,no,no,not_applied,yes,referral
+freshworks,delhi,fintech,business analyst,7.0,yes,yes,rejected,yes,referral
+hcl,noida,pharma,data scientist,14.2,no,yes,pending,yes,naukri
+paytm,hyderabad,consulting,ml engineer,5.3,hybrid,yes,rejected,conditional,naukri
+capgemini,kolkata,consulting,data scientist,29.9,yes,yes,rejected,no,linkedin
+oracle,chennai,consulting,intern,16.6,no,no,not_applied,conditional,referral
+mindtree,chennai,research,data scientist,19.1,hybrid,yes,pending,conditional,indeed
+paytm,noida,consulting,data analyst,4.8,hybrid,no,not_applied,no,indeed
+accenture,noida,pharma,data scientist,23.2,no,yes,pending,yes,indeed
+zoho,kolkata,fintech,ml engineer,8.7,hybrid,yes,selected,yes,company_career_page
+cred,bangalore,research,data scientist,27.2,yes,no,not_applied,conditional,referral
+capgemini,noida,product,data scientist,8.5,hybrid,no,not_applied,no,indeed
+freshworks,mumbai,research,business analyst,8.1,no,yes,pending,yes,indeed
+tech mahindra,kolkata,pharma,data scientist,4.0,yes,no,not_applied,conditional,linkedin
+tcs,gurgaon,it,ml engineer,15.7,no,yes,selected,no,indeed
+capgemini,delhi,fintech,intern,18.3,no,no,not_applied,no,indeed
+amazon,pune,product,business analyst,4.8,yes,no,not_applied,no,naukri
+ibm,mumbai,product,intern,23.9,yes,yes,selected,conditional,linkedin
+ibm,noida,fintech,intern,15.2,yes,yes,selected,conditional,naukri
+phonepe,noida,consulting,intern,17.2,no,yes,rejected,conditional,naukri
+mindtree,noida,pharma,business analyst,14.9,yes,yes,rejected,conditional,linkedin
+bosch,noida,product,intern,13.8,hybrid,no,not_applied,no,indeed
+bosch,delhi,it,data analyst,18.1,hybrid,no,not_applied,conditional,referral
+accenture,noida,it,intern,7.2,yes,no,not_applied,no,indeed
+wipro,gurgaon,it,software engineer,7.9,yes,no,not_applied,conditional,linkedin
+qualcomm,gurgaon,pharma,software engineer,26.3,hybrid,yes,rejected,conditional,linkedin
+hcl,noida,fintech,software engineer,28.5,hybrid,no,not_applied,no,referral
+freshworks,mumbai,product,ml engineer,13.1,yes,no,not_applied,conditional,indeed
+biocon,bangalore,fintech,intern,10.3,hybrid,yes,pending,yes,referral
+freshworks,bangalore,fintech,ml engineer,20.4,yes,yes,pending,yes,referral
+biocon,pune,pharma,software engineer,14.0,no,no,not_applied,yes,linkedin
+siemens,pune,research,software engineer,3.7,yes,no,not_applied,no,company_career_page
+biocon,chennai,product,business analyst,7.2,hybrid,yes,rejected,yes,company_career_page
+siemens,pune,fintech,business analyst,22.3,no,yes,pending,no,company_career_page
+amazon,delhi,research,data analyst,20.8,no,yes,selected,yes,naukri
+capgemini,noida,fintech,ml engineer,3.7,hybrid,yes,rejected,conditional,naukri
+hcl,mumbai,consulting,data scientist,9.0,no,yes,rejected,no,naukri
+qualcomm,delhi,research,software engineer,9.2,yes,yes,pending,conditional,referral
+phonepe,kolkata,research,software engineer,21.1,no,no,not_applied,no,referral
+freshworks,hyderabad,research,ml engineer,3.5,hybrid,no,not_applied,no,company_career_page
+flipkart,chennai,pharma,software engineer,5.8,hybrid,yes,rejected,conditional,linkedin
+qualcomm,bangalore,it,data analyst,24.6,no,yes,pending,yes,naukri
+sap,chennai,pharma,intern,7.8,no,yes,selected,yes,indeed
+wipro,bangalore,research,software engineer,20.6,yes,yes,pending,yes,linkedin
+phonepe,pune,research,business analyst,9.4,hybrid,yes,selected,conditional,company_career_page
+biocon,mumbai,research,business analyst,5.7,yes,no,not_applied,no,naukri
+samsung,delhi,product,ml engineer,9.6,yes,no,not_applied,yes,naukri
+capgemini,delhi,pharma,data analyst,22.5,no,yes,rejected,yes,naukri
+meesho,chennai,fintech,software engineer,26.1,yes,no,not_applied,yes,company_career_page
+mindtree,kolkata,consulting,data scientist,25.4,hybrid,yes,rejected,conditional,referral
+accenture,bangalore,it,data analyst,13.7,hybrid,no,not_applied,no,linkedin
+cred,noida,research,data scientist,21.0,hybrid,yes,selected,conditional,naukri
+biocon,pune,pharma,intern,8.5,no,yes,pending,conditional,naukri
+hcl,kolkata,research,business analyst,10.9,yes,yes,selected,no,naukri
+accenture,gurgaon,pharma,ml engineer,27.2,hybrid,no,not_applied,no,linkedin
+intel,hyderabad,consulting,ml engineer,3.4,no,yes,rejected,no,company_career_page
+google,gurgaon,fintech,data analyst,5.3,hybrid,yes,rejected,conditional,naukri
+cred,hyderabad,research,intern,8.6,no,no,not_applied,yes,naukri
+flipkart,chennai,it,data scientist,3.7,yes,yes,pending,conditional,company_career_page
+hcl,kolkata,consulting,data analyst,7.9,hybrid,no,not_applied,no,indeed
+paytm,noida,it,data analyst,18.7,no,yes,rejected,conditional,linkedin
+capgemini,hyderabad,research,data scientist,14.4,hybrid,no,not_applied,conditional,indeed
+ibm,chennai,it,data analyst,27.1,hybrid,yes,rejected,conditional,linkedin
+hcl,bangalore,research,data scientist,25.1,hybrid,yes,selected,yes,linkedin
+cred,mumbai,fintech,data analyst,12.2,hybrid,yes,pending,yes,linkedin
+accenture,noida,consulting,software engineer,10.0,yes,yes,selected,no,referral
+freshworks,kolkata,it,ml engineer,13.3,hybrid,yes,rejected,yes,linkedin
+bosch,pune,it,ml engineer,18.9,yes,no,not_applied,yes,naukri
+google,delhi,product,software engineer,10.2,no,yes,pending,yes,company_career_page
+accenture,kolkata,it,data scientist,19.9,no,yes,selected,yes,company_career_page
+meesho,hyderabad,research,intern,14.1,hybrid,no,not_applied,no,naukri
+samsung,pune,product,data scientist,17.9,hybrid,no,not_applied,conditional,naukri
+deloitte,chennai,consulting,data scientist,14.8,hybrid,yes,pending,yes,naukri
+siemens,hyderabad,pharma,intern,11.0,no,no,not_applied,yes,indeed
+microsoft,chennai,consulting,data analyst,28.6,yes,no,not_applied,conditional,indeed
+microsoft,noida,research,intern,23.6,yes,no,not_applied,yes,company_career_page
+accenture,pune,fintech,intern,6.8,no,yes,selected,conditional,linkedin
+infosys,delhi,product,ml engineer,26.4,no,no,not_applied,no,indeed
+freshworks,noida,it,data analyst,16.2,hybrid,yes,pending,yes,company_career_page
+freshworks,bangalore,consulting,business analyst,27.2,yes,yes,selected,conditional,naukri
+bosch,delhi,product,business analyst,24.6,hybrid,no,not_applied,yes,linkedin
+oracle,chennai,product,data analyst,14.5,hybrid,no,not_applied,yes,naukri
+cred,chennai,fintech,data analyst,3.6,hybrid,no,not_applied,yes,naukri
+ibm,chennai,fintech,software engineer,10.3,yes,no,not_applied,no,company_career_page
+cognizant,chennai,pharma,intern,17.6,no,yes,rejected,yes,linkedin
+samsung,bangalore,product,ml engineer,20.1,yes,no,not_applied,no,naukri
+google,delhi,pharma,data scientist,10.0,hybrid,yes,pending,conditional,company_career_page
+bosch,gurgaon,it,data scientist,6.8,no,no,not_applied,yes,indeed
+hcl,noida,it,ml engineer,25.5,hybrid,no,not_applied,conditional,company_career_page
+microsoft,delhi,consulting,business analyst,29.6,yes,yes,pending,yes,naukri
+infosys,bangalore,research,business analyst,17.2,hybrid,yes,rejected,conditional,naukri
+hcl,hyderabad,fintech,business analyst,7.6,yes,yes,pending,yes,naukri
+amazon,pune,pharma,ml engineer,10.4,yes,yes,selected,no,referral
+google,noida,research,software engineer,3.5,hybrid,yes,rejected,no,company_career_page
+phonepe,kolkata,pharma,data scientist,27.7,hybrid,no,not_applied,conditional,linkedin
+phonepe,hyderabad,research,business analyst,6.2,no,yes,rejected,no,referral
+samsung,gurgaon,product,software engineer,18.6,hybrid,yes,pending,no,linkedin
+tech mahindra,delhi,it,data analyst,10.4,no,no,not_applied,no,indeed
+infosys,delhi,product,ml engineer,18.0,hybrid,yes,pending,conditional,company_career_page
+ibm,delhi,consulting,data scientist,20.6,yes,no,not_applied,conditional,indeed
+phonepe,chennai,product,intern,25.4,no,no,not_applied,no,indeed
+qualcomm,kolkata,it,ml engineer,8.6,yes,no,not_applied,no,naukri
+hcl,gurgaon,it,software engineer,3.3,no,no,not_applied,no,indeed
+sap,hyderabad,fintech,data scientist,6.7,yes,yes,rejected,yes,referral
+wipro,hyderabad,pharma,data scientist,27.3,yes,yes,rejected,yes,company_career_page
+tech mahindra,bangalore,fintech,ml engineer,26.6,hybrid,yes,rejected,no,naukri
+cognizant,bangalore,product,ml engineer,19.1,yes,yes,selected,conditional,referral
+deloitte,delhi,research,intern,19.2,no,no,not_applied,conditional,indeed
+paytm,gurgaon,fintech,business analyst,21.0,no,yes,rejected,yes,referral
+microsoft,noida,pharma,ml engineer,7.7,yes,yes,rejected,no,naukri
+google,pune,consulting,intern,27.7,no,yes,selected,conditional,company_career_page
+google,chennai,it,data analyst,14.3,no,yes,rejected,no,referral
+google,chennai,research,software engineer,13.3,yes,no,not_applied,no,company_career_page
+sap,noida,product,software engineer,17.0,hybrid,no,not_applied,yes,linkedin
+capgemini,noida,fintech,data scientist,4.3,no,yes,selected,conditional,indeed
+tech mahindra,delhi,research,intern,7.5,no,no,not_applied,no,indeed
+qualcomm,pune,research,software engineer,22.9,no,no,not_applied,conditional,linkedin
+flipkart,noida,product,data analyst,5.2,hybrid,yes,rejected,yes,naukri
+siemens,chennai,pharma,business analyst,19.3,yes,no,not_applied,yes,indeed
+intel,chennai,consulting,software engineer,9.6,yes,no,not_applied,yes,linkedin
+wipro,gurgaon,research,business analyst,13.5,hybrid,yes,pending,no,company_career_page
+hcl,delhi,consulting,software engineer,10.8,hybrid,yes,pending,no,naukri
+ibm,kolkata,fintech,ml engineer,12.6,no,yes,rejected,no,referral
+cipla,noida,it,software engineer,22.4,yes,no,not_applied,conditional,naukri
+freshworks,noida,product,ml engineer,11.0,hybrid,no,not_applied,conditional,naukri
+ibm,hyderabad,product,data scientist,18.3,no,no,not_applied,conditional,referral
+wipro,kolkata,it,data analyst,15.9,no,no,not_applied,no,company_career_page
+mindtree,noida,consulting,intern,20.9,yes,yes,selected,no,referral
+mindtree,noida,pharma,data analyst,28.3,hybrid,no,not_applied,no,indeed
+flipkart,noida,it,data scientist,22.8,yes,yes,rejected,no,naukri
+accenture,mumbai,product,business analyst,8.8,no,yes,selected,yes,referral
+hcl,hyderabad,research,software engineer,3.8,no,no,not_applied,conditional,naukri
+phonepe,mumbai,research,intern,10.1,no,yes,rejected,conditional,indeed
+tcs,mumbai,consulting,data scientist,19.1,yes,yes,rejected,no,company_career_page
+sap,pune,pharma,data analyst,4.4,no,no,not_applied,conditional,referral
+infosys,mumbai,consulting,ml engineer,16.4,hybrid,yes,pending,yes,company_career_page
+zoho,hyderabad,product,software engineer,19.1,hybrid,no,not_applied,no,referral
+biocon,delhi,consulting,data analyst,12.0,hybrid,no,not_applied,yes,linkedin
+ibm,gurgaon,pharma,ml engineer,23.8,no,no,not_applied,no,company_career_page
+accenture,chennai,consulting,data scientist,5.9,yes,yes,pending,conditional,indeed
+phonepe,gurgaon,consulting,intern,5.0,hybrid,yes,rejected,no,linkedin
+accenture,pune,fintech,data analyst,22.7,no,no,not_applied,conditional,referral
+ibm,noida,consulting,software engineer,16.4,no,yes,pending,no,linkedin
+flipkart,hyderabad,product,data scientist,21.6,hybrid,yes,pending,yes,referral
+ibm,chennai,it,data scientist,14.7,no,yes,selected,yes,naukri
+zoho,kolkata,product,data analyst,9.7,yes,yes,pending,conditional,indeed
+infosys,noida,pharma,data analyst,25.1,yes,yes,rejected,conditional,linkedin
+zoho,hyderabad,consulting,data analyst,24.6,yes,yes,selected,conditional,referral
+tcs,hyderabad,research,data scientist,21.8,no,no,not_applied,no,company_career_page
+phonepe,gurgaon,consulting,intern,10.3,yes,yes,selected,conditional,linkedin
+tech mahindra,chennai,product,intern,18.9,no,yes,pending,yes,linkedin
+meesho,chennai,research,software engineer,12.7,no,no,not_applied,conditional,indeed
+google,noida,it,intern,5.5,yes,no,not_applied,no,naukri
+amazon,gurgaon,fintech,data scientist,27.8,yes,no,not_applied,yes,naukri
+accenture,gurgaon,fintech,data scientist,6.7,no,no,not_applied,conditional,linkedin
+wipro,delhi,it,business analyst,28.7,no,no,not_applied,no,indeed
+flipkart,mumbai,fintech,intern,15.0,yes,no,not_applied,no,naukri
+amazon,hyderabad,research,business analyst,8.0,no,yes,selected,conditional,naukri
+qualcomm,hyderabad,fintech,business analyst,17.6,hybrid,yes,selected,yes,naukri
+capgemini,hyderabad,product,intern,26.6,yes,no,not_applied,yes,referral
+amazon,kolkata,product,data analyst,22.8,no,no,not_applied,no,indeed
+bosch,mumbai,fintech,intern,24.8,no,no,not_applied,conditional,indeed
+capgemini,noida,pharma,software engineer,20.8,yes,no,not_applied,yes,linkedin
+biocon,noida,product,business analyst,21.7,hybrid,yes,selected,yes,linkedin
+paytm,hyderabad,research,business analyst,25.9,yes,yes,rejected,conditional,referral
+ibm,mumbai,consulting,software engineer,9.7,yes,yes,pending,conditional,naukri
+freshworks,noida,pharma,data scientist,16.2,hybrid,no,not_applied,no,indeed
+biocon,gurgaon,consulting,ml engineer,9.0,hybrid,yes,selected,no,linkedin
+capgemini,noida,fintech,ml engineer,29.7,no,no,not_applied,yes,linkedin
+google,gurgaon,pharma,intern,28.5,hybrid,yes,rejected,no,company_career_page
+cipla,kolkata,it,business analyst,4.1,hybrid,no,not_applied,conditional,indeed
+qualcomm,gurgaon,fintech,software engineer,22.1,no,yes,pending,yes,naukri
+biocon,noida,fintech,software engineer,28.0,hybrid,no,not_applied,no,referral
+infosys,bangalore,it,software engineer,7.9,yes,no,not_applied,no,indeed
+tcs,delhi,it,business analyst,18.3,no,no,not_applied,no,naukri
+sap,bangalore,product,intern,27.7,yes,yes,pending,no,indeed
+wipro,hyderabad,it,ml engineer,3.9,no,yes,selected,conditional,referral
+infosys,noida,fintech,intern,21.8,hybrid,no,not_applied,no,linkedin
+samsung,noida,it,software engineer,11.0,no,no,not_applied,conditional,naukri
+oracle,hyderabad,it,business analyst,28.0,hybrid,yes,rejected,no,indeed
+freshworks,delhi,consulting,data scientist,29.2,no,no,not_applied,no,company_career_page
+hcl,hyderabad,product,software engineer,28.5,no,no,not_applied,yes,referral
+bosch,kolkata,consulting,data scientist,15.8,hybrid,yes,pending,conditional,linkedin
+bosch,delhi,it,ml engineer,26.3,hybrid,no,not_applied,no,company_career_page
+sap,hyderabad,pharma,intern,25.8,hybrid,no,not_applied,no,indeed
+oracle,chennai,fintech,business analyst,11.6,no,no,not_applied,conditional,indeed
+google,bangalore,research,intern,25.4,hybrid,yes,pending,no,company_career_page
+qualcomm,noida,research,ml engineer,4.0,hybrid,no,not_applied,conditional,linkedin
+tech mahindra,chennai,fintech,ml engineer,19.1,yes,yes,selected,conditional,referral
+phonepe,kolkata,pharma,business analyst,9.2,yes,yes,rejected,no,referral
+intel,pune,research,ml engineer,6.3,hybrid,yes,rejected,yes,linkedin
+ibm,chennai,product,data analyst,5.1,no,no,not_applied,no,indeed
+deloitte,kolkata,it,intern,21.8,yes,yes,rejected,yes,linkedin
+biocon,mumbai,consulting,intern,12.2,yes,yes,pending,no,linkedin
+infosys,hyderabad,consulting,ml engineer,22.6,no,yes,rejected,no,linkedin
+capgemini,pune,it,data scientist,4.8,hybrid,yes,pending,conditional,indeed
+zoho,gurgaon,fintech,ml engineer,11.5,yes,yes,pending,yes,referral
+oracle,kolkata,research,intern,17.6,yes,no,not_applied,yes,company_career_page
+accenture,pune,pharma,data scientist,24.3,no,no,not_applied,no,indeed
+infosys,noida,pharma,software engineer,11.6,hybrid,yes,rejected,conditional,naukri
+hcl,chennai,product,ml engineer,19.9,no,no,not_applied,conditional,referral
+paytm,mumbai,research,data analyst,26.9,hybrid,yes,pending,conditional,linkedin
+samsung,chennai,consulting,ml engineer,19.6,no,no,not_applied,conditional,referral
+cred,hyderabad,product,software engineer,9.3,no,no,not_applied,yes,naukri
+meesho,mumbai,it,ml engineer,3.7,yes,no,not_applied,yes,company_career_page
+meesho,noida,pharma,intern,26.5,hybrid,no,not_applied,yes,referral
+phonepe,hyderabad,fintech,business analyst,3.6,hybrid,no,not_applied,no,naukri
+cred,hyderabad,research,data scientist,26.6,no,yes,rejected,no,indeed
+flipkart,gurgaon,pharma,intern,17.3,no,yes,selected,conditional,company_career_page
+intel,noida,product,intern,28.4,yes,no,not_applied,yes,referral
+oracle,hyderabad,product,data analyst,24.6,yes,yes,pending,conditional,naukri
+freshworks,delhi,fintech,business analyst,29.9,hybrid,yes,rejected,yes,indeed
+paytm,delhi,product,ml engineer,12.5,yes,no,not_applied,no,company_career_page
+capgemini,kolkata,product,software engineer,23.7,yes,yes,pending,conditional,indeed
+intel,chennai,fintech,data analyst,13.9,yes,no,not_applied,conditional,company_career_page
+infosys,kolkata,fintech,software engineer,16.0,hybrid,no,not_applied,yes,linkedin
+sap,pune,it,software engineer,19.9,yes,no,not_applied,no,naukri
+accenture,chennai,product,intern,26.6,yes,no,not_applied,no,naukri
+capgemini,pune,product,business analyst,29.6,hybrid,yes,rejected,conditional,company_career_page
+deloitte,pune,product,business analyst,23.7,yes,no,not_applied,no,company_career_page
+siemens,noida,pharma,data scientist,14.3,hybrid,no,not_applied,yes,linkedin
+hcl,pune,research,ml engineer,14.4,no,yes,pending,no,naukri
+flipkart,mumbai,it,data analyst,22.9,hybrid,yes,selected,no,company_career_page
+hcl,delhi,research,software engineer,9.4,hybrid,yes,selected,no,indeed
+siemens,kolkata,fintech,ml engineer,6.0,hybrid,no,not_applied,yes,indeed
+infosys,pune,product,ml engineer,12.6,hybrid,no,not_applied,no,naukri
+ibm,hyderabad,research,ml engineer,10.8,hybrid,no,not_applied,yes,referral
+accenture,delhi,product,data analyst,11.0,no,no,not_applied,conditional,referral
+meesho,kolkata,pharma,ml engineer,9.3,hybrid,no,not_applied,conditional,referral
+deloitte,pune,research,ml engineer,4.1,no,yes,pending,conditional,naukri
+infosys,chennai,it,data scientist,3.5,yes,yes,selected,no,referral
+google,noida,it,business analyst,29.7,no,yes,rejected,no,indeed
+hcl,noida,it,business analyst,14.5,hybrid,yes,selected,no,linkedin
+amazon,mumbai,product,data scientist,13.4,hybrid,no,not_applied,conditional,indeed
+amazon,bangalore,consulting,software engineer,21.4,yes,no,not_applied,yes,company_career_page
+zoho,noida,it,intern,8.9,no,yes,rejected,conditional,linkedin
+capgemini,delhi,it,software engineer,28.6,no,yes,selected,yes,naukri
+paytm,noida,research,business analyst,24.2,no,yes,rejected,yes,indeed
+cognizant,delhi,research,intern,5.4,hybrid,yes,selected,yes,referral
+oracle,bangalore,it,intern,14.3,hybrid,no,not_applied,yes,naukri
+biocon,pune,fintech,data scientist,26.7,yes,yes,selected,yes,naukri
+zoho,kolkata,research,ml engineer,28.5,hybrid,yes,selected,no,naukri
+freshworks,kolkata,pharma,intern,15.6,hybrid,yes,rejected,conditional,linkedin
+paytm,delhi,product,software engineer,19.6,no,no,not_applied,no,naukri
+biocon,kolkata,fintech,data analyst,7.5,no,yes,rejected,conditional,naukri
+wipro,bangalore,pharma,software engineer,29.8,no,yes,pending,conditional,company_career_page
+meesho,noida,research,software engineer,9.3,hybrid,yes,rejected,no,naukri
+wipro,noida,product,ml engineer,28.5,yes,no,not_applied,yes,indeed
+deloitte,mumbai,it,software engineer,20.5,hybrid,yes,selected,conditional,linkedin
+tech mahindra,kolkata,it,business analyst,19.4,no,no,not_applied,no,referral
+bosch,hyderabad,it,software engineer,16.8,yes,no,not_applied,yes,company_career_page
+paytm,kolkata,it,data analyst,9.2,no,no,not_applied,no,indeed
+flipkart,noida,fintech,intern,7.8,hybrid,no,not_applied,no,company_career_page
+amazon,pune,research,data analyst,9.0,hybrid,no,not_applied,conditional,linkedin
+deloitte,gurgaon,it,data analyst,8.0,no,yes,selected,yes,naukri
+cognizant,kolkata,research,intern,24.0,hybrid,no,not_applied,no,indeed
+paytm,delhi,research,intern,12.5,hybrid,no,not_applied,no,linkedin
+ibm,pune,product,data analyst,4.6,yes,yes,pending,yes,linkedin
+amazon,noida,product,intern,29.2,hybrid,yes,rejected,conditional,indeed
+amazon,hyderabad,fintech,ml engineer,26.9,yes,no,not_applied,no,linkedin
+accenture,pune,research,data scientist,28.0,hybrid,no,not_applied,no,naukri
+tcs,noida,product,software engineer,29.9,yes,no,not_applied,conditional,naukri
+infosys,delhi,it,data analyst,7.7,hybrid,no,not_applied,no,naukri
+flipkart,gurgaon,it,ml engineer,13.7,no,no,not_applied,no,indeed
+bosch,noida,research,data scientist,23.5,yes,yes,rejected,conditional,referral
+mindtree,hyderabad,research,ml engineer,21.8,no,no,not_applied,yes,naukri
+siemens,delhi,research,business analyst,7.2,no,yes,selected,no,company_career_page
+hcl,delhi,product,business analyst,25.0,hybrid,yes,pending,conditional,referral
+meesho,noida,pharma,data scientist,9.1,hybrid,no,not_applied,no,referral
+freshworks,noida,consulting,data scientist,9.0,yes,no,not_applied,conditional,linkedin
+qualcomm,noida,product,data scientist,17.5,yes,yes,pending,no,linkedin
+freshworks,kolkata,pharma,business analyst,19.0,yes,yes,pending,yes,linkedin
+sap,mumbai,research,ml engineer,18.7,yes,yes,pending,yes,linkedin
+oracle,kolkata,consulting,data analyst,5.5,yes,yes,pending,yes,naukri
+biocon,delhi,it,ml engineer,26.7,hybrid,no,not_applied,yes,indeed
+siemens,hyderabad,it,intern,10.2,no,no,not_applied,yes,linkedin
+freshworks,hyderabad,it,software engineer,6.5,hybrid,yes,selected,conditional,linkedin
+phonepe,chennai,product,ml engineer,27.0,hybrid,no,not_applied,conditional,naukri
+zoho,gurgaon,research,business analyst,28.8,yes,yes,pending,no,referral
+paytm,pune,product,data analyst,26.3,no,no,not_applied,yes,company_career_page
+paytm,noida,pharma,ml engineer,24.9,hybrid,yes,selected,no,referral
+samsung,kolkata,research,ml engineer,20.7,hybrid,yes,selected,conditional,naukri
+freshworks,chennai,fintech,data scientist,17.9,no,no,not_applied,no,indeed
+freshworks,delhi,fintech,data analyst,5.3,yes,yes,pending,conditional,linkedin
+wipro,delhi,fintech,ml engineer,14.0,yes,no,not_applied,yes,naukri
+zoho,bangalore,research,intern,13.1,yes,yes,pending,conditional,indeed
+cipla,kolkata,research,business analyst,10.0,hybrid,no,not_applied,conditional,referral
+meesho,delhi,pharma,data analyst,22.5,hybrid,yes,pending,no,naukri
+intel,chennai,consulting,software engineer,16.4,hybrid,no,not_applied,conditional,referral
+cred,kolkata,pharma,data scientist,5.2,yes,yes,pending,no,naukri
+flipkart,pune,consulting,software engineer,8.9,no,yes,selected,conditional,indeed
+cipla,gurgaon,research,ml engineer,21.4,yes,yes,selected,conditional,indeed
+biocon,chennai,research,ml engineer,5.1,no,yes,pending,yes,referral
+biocon,gurgaon,it,ml engineer,26.0,yes,yes,rejected,no,indeed
+flipkart,bangalore,pharma,business analyst,16.4,yes,yes,rejected,no,referral
+qualcomm,pune,fintech,intern,16.0,hybrid,yes,selected,no,indeed
+bosch,chennai,fintech,ml engineer,19.0,yes,yes,pending,no,naukri
+wipro,hyderabad,fintech,data analyst,25.3,yes,no,not_applied,yes,naukri
+wipro,delhi,consulting,intern,12.4,no,no,not_applied,no,indeed
+hcl,kolkata,research,business analyst,21.3,no,no,not_applied,yes,company_career_page
+tech mahindra,pune,research,business analyst,18.3,no,yes,pending,conditional,indeed
+accenture,chennai,fintech,business analyst,10.2,yes,yes,pending,no,linkedin
+siemens,kolkata,it,data analyst,26.7,no,no,not_applied,yes,indeed
+ibm,hyderabad,pharma,ml engineer,24.5,no,no,not_applied,no,naukri
+tcs,pune,consulting,data scientist,20.8,no,yes,rejected,no,company_career_page
+google,noida,it,data analyst,26.0,hybrid,no,not_applied,yes,linkedin
+deloitte,noida,pharma,software engineer,26.4,hybrid,no,not_applied,no,naukri
+hcl,pune,consulting,data scientist,22.1,hybrid,no,not_applied,no,naukri
+ibm,delhi,consulting,data analyst,25.6,hybrid,no,not_applied,no,company_career_page
+cred,kolkata,consulting,ml engineer,21.8,yes,no,not_applied,conditional,referral
+intel,hyderabad,research,data scientist,21.4,yes,no,not_applied,conditional,linkedin
+intel,gurgaon,product,data analyst,19.7,hybrid,yes,pending,conditional,company_career_page
+zoho,noida,it,software engineer,23.3,yes,yes,selected,no,company_career_page
+microsoft,noida,consulting,data analyst,7.3,hybrid,no,not_applied,no,indeed
+infosys,noida,pharma,data analyst,26.8,no,yes,rejected,yes,indeed
+oracle,kolkata,it,ml engineer,26.5,yes,yes,pending,yes,referral
+ibm,pune,it,ml engineer,3.8,yes,no,not_applied,no,company_career_page
+infosys,delhi,it,data scientist,25.3,hybrid,yes,rejected,no,linkedin
+oracle,pune,pharma,business analyst,6.5,no,no,not_applied,yes,linkedin
+amazon,chennai,consulting,software engineer,12.0,yes,no,not_applied,conditional,indeed
+capgemini,hyderabad,it,ml engineer,23.1,no,no,not_applied,conditional,naukri
+wipro,noida,fintech,data analyst,7.3,hybrid,yes,selected,no,indeed
+bosch,hyderabad,consulting,data scientist,25.1,hybrid,yes,rejected,conditional,naukri
+cognizant,hyderabad,consulting,intern,25.5,yes,yes,rejected,conditional,company_career_page
+freshworks,chennai,fintech,software engineer,16.7,hybrid,no,not_applied,yes,linkedin
+paytm,noida,pharma,software engineer,3.2,hybrid,yes,selected,yes,naukri
+biocon,mumbai,fintech,intern,10.8,no,yes,pending,conditional,referral
+infosys,pune,consulting,intern,19.7,hybrid,yes,rejected,yes,naukri
+samsung,hyderabad,research,data scientist,29.5,hybrid,no,not_applied,no,company_career_page
+siemens,gurgaon,research,ml engineer,20.1,no,no,not_applied,conditional,naukri
+biocon,chennai,pharma,intern,10.0,no,yes,rejected,conditional,referral
+tcs,pune,it,intern,20.1,hybrid,no,not_applied,yes,linkedin
+qualcomm,pune,consulting,business analyst,17.6,hybrid,no,not_applied,no,indeed
+wipro,hyderabad,it,software engineer,24.1,hybrid,no,not_applied,conditional,linkedin
+sap,kolkata,pharma,software engineer,5.9,no,yes,pending,yes,linkedin
+cognizant,delhi,fintech,data scientist,23.5,yes,yes,pending,yes,referral
+qualcomm,delhi,it,data scientist,17.6,hybrid,no,not_applied,conditional,company_career_page
+microsoft,noida,it,ml engineer,29.0,no,no,not_applied,conditional,indeed
+amazon,bangalore,research,data scientist,12.2,no,yes,rejected,conditional,indeed
+hcl,pune,product,software engineer,20.1,hybrid,yes,selected,conditional,company_career_page
+flipkart,hyderabad,pharma,data scientist,28.2,hybrid,yes,pending,conditional,referral
+amazon,bangalore,research,intern,5.8,hybrid,no,not_applied,conditional,indeed
+cred,noida,fintech,data analyst,28.3,hybrid,yes,rejected,no,naukri
+biocon,hyderabad,consulting,intern,21.6,no,no,not_applied,no,indeed
+zoho,bangalore,product,intern,4.8,yes,no,not_applied,no,indeed
+cognizant,delhi,fintech,data analyst,11.1,yes,no,not_applied,yes,indeed
+freshworks,bangalore,product,intern,22.1,hybrid,no,not_applied,yes,company_career_page
+amazon,pune,pharma,ml engineer,4.8,yes,yes,selected,no,naukri
+freshworks,bangalore,research,software engineer,18.7,no,no,not_applied,yes,linkedin
+hcl,chennai,it,ml engineer,12.3,no,yes,selected,conditional,indeed
+cognizant,hyderabad,fintech,intern,19.8,hybrid,yes,selected,yes,linkedin
+capgemini,delhi,it,intern,4.2,yes,yes,rejected,yes,referral
+siemens,kolkata,it,data analyst,26.5,hybrid,yes,pending,yes,referral
+phonepe,kolkata,it,business analyst,29.3,hybrid,no,not_applied,yes,indeed
+freshworks,bangalore,fintech,business analyst,29.2,no,no,not_applied,conditional,indeed
+accenture,delhi,research,intern,23.2,yes,no,not_applied,conditional,referral
+bosch,chennai,it,data analyst,6.5,yes,yes,pending,yes,indeed

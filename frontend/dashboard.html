@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JobAI – Analytics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Inter, sans-serif;
+      background: radial-gradient(circle at top, #1e3a8a, #020617);
+      color: white;
+    }
+
+    .wrapper { padding: 40px; }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 28px;
+      padding: 40px;
+      box-shadow: 0 40px 120px rgba(0,0,0,.6);
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 30px;
+    }
+
+    .nav a {
+      color: #c7d2fe;
+      margin-left: 20px;
+      text-decoration: none;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+
+    canvas {
+      background: rgba(255,255,255,0.04);
+      border-radius: 20px;
+      padding: 20px;
+    }
+
+    @media(max-width:768px){
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="wrapper">
+  <div class="card">
+
+    <div class="topbar">
+      <h1>📊 JobAI Analytics</h1>
+      <div class="nav">
+        <a href="/">Predictor</a>
+        <a href="/dashboard">Dashboard</a>
+      </div>
+    </div>
+
+    <div class="grid">
+      <canvas id="usageChart"></canvas>
+      <canvas id="systemChart"></canvas>
+    </div>
+
+  </div>
+</div>
+
+<script>
+async function loadDashboard() {
+  const res = await fetch("/metrics");
+  const data = await res.json();
+
+  // Chart 1: System usage
+  new Chart(document.getElementById("usageChart"), {
+    type: "bar",
+    data: {
+      labels: ["Profiles", "Requests Today", "Recommendations"],
+      datasets: [{
+        label: "Usage",
+        data: [
+          data.profiles_analyzed,
+          data.requests_today,
+          data.recommendations_served
+        ],
+        backgroundColor: "#4f46e5"
+      }]
+    }
+  });
+
+  // Chart 2: Platform coverage
+  new Chart(document.getElementById("systemChart"), {
+    type: "doughnut",
+    data: {
+      labels: ["Companies", "Cities", "Models"],
+      datasets: [{
+        data: [data.companies, data.cities, data.models],
+        backgroundColor: ["#2563eb", "#7c3aed", "#0ea5e9"]
+      }]
+    }
+  });
+}
+
+loadDashboard();
+</script>
+
+</body>
+</html>
