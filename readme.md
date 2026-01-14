@@ -84,9 +84,6 @@ JobAI/
 ### Main Interface
 ![Main UI](screenshots/ui-main.png)
 
-### Filled Input Example
-![Filled Form](screenshots/ui-filled-form.png)
-
 ### Prediction Result
 ![Prediction](screenshots/ui-prediction.png)
 
