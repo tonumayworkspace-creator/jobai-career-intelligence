@@ -93,12 +93,6 @@ JobAI/
 ### Recommendations View
 ![Recommendations](screenshots/ui-recommendations.png)
 
-### Analytics Dashboard
-![Dashboard](screenshots/dashboard.png)
-
-### Backend Running
-![Backend](screenshots/backend-running.png)
-
 ---
 
 ## 🔌 API Endpoints
